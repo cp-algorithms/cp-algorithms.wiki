@@ -1,3 +1,1 @@
-# e-maxx-eng Wiki
-
-* [Translation Progress](progress.md)
+This wiki collects some additional infos / plans / tricks of the e-maxx-eng project. 
