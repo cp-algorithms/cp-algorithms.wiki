@@ -8,20 +8,20 @@
 | Sieve of Eratosthenes | [ru](http://e-maxx.ru/algo/eratosthenes_sieve) [en](http://e-maxx-eng.appspot.com/algebra/sieve-of-eratosthenes.html) | :heavy_check_mark: |
 | Extended Euclidean Algorithm | [ru](http://e-maxx.ru/algo/extended_euclid_algorithm) [en](http://e-maxx-eng.appspot.com/algebra/extended-euclid-algorithm.html) | :heavy_check_mark: |
 | Binary Exponentiation | [ru](http://e-maxx.ru/algo/binary_pow) [en](http://e-maxx-eng.appspot.com/algebra/binary-exp.html) | :heavy_check_mark: |
-| Balanced Ternary | [ru](http://e-maxx-eng.appspot.com/algebra/balanced-ternary.html) | :heavy_check_mark: |
+| Balanced Ternary | [ru](http://e-maxx.ru/algo/balanced_ternary) [en](http://e-maxx-eng.appspot.com/algebra/balanced-ternary.html) | :heavy_check_mark: |
 | Linear Diophantine Equations | [ru](http://e-maxx.ru/algo/diofant_2_equation) [en](http://e-maxx-eng.appspot.com/algebra/linear-diophantine-equation.html) | :heavy_check_mark: |
 | Modular linear equation of the first order | [ru](http://e-maxx.ru/algo/diofant_1_equation) | :heavy_multiplication_x: |
 | Modular Inverse | [ru](http://e-maxx.ru/algo/reverse_element) [en](http://e-maxx-eng.appspot.com/algebra/module-inverse.html) | :heavy_check_mark: |
-| Chinese Remainder Theorem | [ru](http://e-maxx-eng.appspot.com/algebra/chinese-remainder-theorem.html) | :heavy_check_mark: |
-| Primitive Root | [ru](http://e-maxx-eng.appspot.com/algebra/primitive-root.html) | :heavy_check_mark: |
-| Discrete Root | [ru](http://e-maxx-eng.appspot.com/algebra/discrete-root.html) | :heavy_check_mark: |
+| Chinese Remainder Theorem | [ru](http://e-maxx.ru/algo/chinese_theorem) [en](http://e-maxx-eng.appspot.com/algebra/chinese-remainder-theorem.html) | :heavy_check_mark: |
+| Primitive Root | [ru](http://e-maxx.ru/algo/primitive_root) [en](http://e-maxx-eng.appspot.com/algebra/primitive-root.html) | :heavy_check_mark: |
+| Discrete Root | [ru](http://e-maxx.ru/algo/discrete_root) [en](http://e-maxx-eng.appspot.com/algebra/discrete-root.html) | :heavy_check_mark: |
 | Discrete Log | [ru](http://e-maxx.ru/algo/discrete_log) [en](http://e-maxx-eng.appspot.com/algebra/discrete-log.html) | :heavy_check_mark: |
-| Enumerating submasks of a bitmask | [ru](http://e-maxx-eng.appspot.com/algebra/all-submasks.html) | :heavy_check_mark: |
+| Enumerating submasks of a bitmask | [ru](http://e-maxx.ru/algo/all_submasks) [en](http://e-maxx-eng.appspot.com/algebra/all-submasks.html) | :heavy_check_mark: |
 | Gray code | [ru](http://e-maxx.ru/algo/gray_code) [en](http://e-maxx-eng.appspot.com/algebra/gray-code.html) | :heavy_check_mark: |
-| Sieve of Eratosthenes Having Linear Time Complexity | [ru](http://e-maxx-eng.appspot.com/algebra/prime-sieve-linear.html) | :heavy_check_mark: |
+| Sieve of Eratosthenes Having Linear Time Complexity | [ru](http://e-maxx.ru/algo/prime_sieve_linear) [en](http://e-maxx-eng.appspot.com/algebra/prime-sieve-linear.html) | :heavy_check_mark: |
 | Long Arithmetics | [ru](http://e-maxx.ru/algo/big_integer) [en](http://e-maxx-eng.appspot.com/algebra/big-integer.html) | :heavy_check_mark: |
 | Fibonacci Numbers | [ru](http://e-maxx.ru/algo/fibonacci_numbers) [en](http://e-maxx-eng.appspot.com/algebra/fibonacci-numbers.html) | :heavy_check_mark: |
-| Finding Power of Factorial Divisor | [ru](http://e-maxx-eng.appspot.com/algebra/factorial-divisors.html) | :heavy_check_mark: |
+| Finding Power of Factorial Divisor | [ru](http://e-maxx.ru/algo/factorial_divisors) [en](http://e-maxx-eng.appspot.com/algebra/factorial-divisors.html) | :heavy_check_mark: |
 | The factorial N! modulo P in O (P log N) | [ru](http://e-maxx.ru/algo/modular_factorial) | :heavy_multiplication_x: |
 | BPSW test on the simplicity of numbers in O (log N)| [ru](http://e-maxx.ru/algo/bpsw) | :heavy_multiplication_x: |
 | Efficient algorithms for factorization: Pollard p-1 Pollard p, bent, Pollard Monte Carlo, Farm| [ru](http://e-maxx.ru/algo/factorization) | :heavy_multiplication_x: |
