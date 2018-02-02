@@ -1,4 +1,4 @@
-# Translation Progress (69 / 145 + 5)
+# Translation Progress (69.5 / 145 + 5)
 
 | Article | Links ru/en | Progress |
 | :------ | :---------: | :------: |
@@ -39,7 +39,7 @@
 | **Dynamic Programming** | | 1/2 |
 | Dynamic Programming on Broken Profile. Problem "Parquet" | [ru](http://e-maxx.ru/algo/profile_dynamics) [en](http://e-maxx-eng.appspot.com/dynamic_programming/profile-dynamics.html) | :heavy_check_mark: |
 | Finding the largest zero submatrix in O (N M)  | [ru](http://e-maxx.ru/algo/maximum_zero_submatrix) | :heavy_multiplication_x: |
-| **String Processing** | | 7/12 |
+| **String Processing** | | 6.5/12 |
 | String Hashing | [ru](http://e-maxx.ru/algo/string_hashes) [en](http://e-maxx-eng.appspot.com/string/string-hashing.html) | :heavy_check_mark: |
 | Rabin-Karp for String Matching | [ru](http://e-maxx.ru/algo/rabin_karp) [en](http://e-maxx-eng.appspot.com/string/rabin-karp.html) | :heavy_check_mark: |
 | Parsing of expressions in O (N). Reverse Polish notation  | [ru](http://e-maxx.ru/algo/expressions_parsing) | :heavy_multiplication_x: |
@@ -47,7 +47,7 @@
 | Suffix automaton. Construction in O (N) and use  | [ru](http://e-maxx.ru/algo/suffix_automata) | :heavy_multiplication_x: |
 | Suffix Tree | [ru](http://e-maxx.ru/algo/ukkonen) [en](http://e-maxx-eng.appspot.com/string/suffix-tree-ukkonen.html) | :heavy_check_mark: |
 | Z-function | [ru](http://e-maxx.ru/algo/z_function) [en](http://e-maxx-eng.appspot.com/string/z-function.html) | :heavy_check_mark: |
-| Prefix function | [ru](http://e-maxx.ru/algo/prefix_function) [en](http://e-maxx-eng.appspot.com/string/prefix-function.html) | :heavy_check_mark: |
+| Prefix function | [ru](http://e-maxx.ru/algo/prefix_function) [en](http://e-maxx-eng.appspot.com/string/prefix-function.html) |  :wavy_dash: |
 | Finding all sub-palindromes in O(N) | [ru](http://e-maxx.ru/algo/palindromes_count) [en](http://e-maxx-eng.appspot.com/string/manacher.html) | :heavy_check_mark: |
 | Decomposition Of Lyndon. Algorithm Of Duval. Finding the smallest cyclic shift O (N) time and O (1) memory  | [ru](http://e-maxx.ru/algo/duval_algorithm) | :heavy_multiplication_x: |
 | Algorithm Aho-Corasick  | [ru](http://e-maxx.ru/algo/aho_corasick) | :heavy_multiplication_x: |
@@ -100,7 +100,7 @@
 | Finding common tangents to two circles  | [ru](http://e-maxx.ru/algo/circle_tangents) | :heavy_multiplication_x: |
 | Find the pairs of intersecting line segments sweep out a direct algorithm in O (N log N)  | [ru](http://e-maxx.ru/algo/intersecting_segments) | :heavy_multiplication_x: |
 | Convex hull trick and Li Chao tree | [en](http://e-maxx-eng.appspot.com/geometry/convex_hull_trick.html) | :new: |
-| **Graphs** | | 19/51 |
+| **Graphs** | | 20/51 |
 | Breadth First Search | [ru](http://e-maxx.ru/algo/bfs) [en](http://e-maxx-eng.appspot.com/graph/breadth-first-search.html) | :heavy_check_mark: |
 | Depth First Search | [ru](http://e-maxx.ru/algo/dfs) [en](http://e-maxx-eng.appspot.com/graph/depth-first-search.html) | :heavy_check_mark: |
 | Bipartite Graph Check | [ru](http://e-maxx.ru/algo/bipartite_checking) [en](http://e-maxx-eng.appspot.com/graph/bipartite-check.html) | :heavy_check_mark: |
@@ -120,7 +120,7 @@
 | Finding Connected Components | [ru](http://e-maxx.ru/algo/connected_components) [en](http://e-maxx-eng.appspot.com/graph/search-for-connected-components.html) | :heavy_check_mark: |
 | Lowest Common Ancestor | [ru](http://e-maxx.ru/algo/lca) [en](http://e-maxx-eng.appspot.com/graph/lca.html) | :heavy_check_mark: |
 | The lowest common ancestor. Finding a O (log N) with preprocessing O (N log N) (binary expansion method)| [ru](http://e-maxx.ru/algo/lca_simpler) | :heavy_multiplication_x: |
-| The lowest common ancestor. Finding the O (1) preprocessing O (N) (algorithm Farah-Colton and Bender)| [ru](http://e-maxx.ru/algo/lca_linear) | :heavy_multiplication_x: |
+| Lowest Common Ancestor - Farach-Colton and Bender algorithm| [ru](http://e-maxx.ru/algo/lca_linear) [en](https://e-maxx-eng.appspot.com/graph/lca_farachcoltonbender.md) | :heavy_check_mark: |
 | The task of RMQ (Range Minimum Query minimum on the interval). A solution in O (1) preprocessing O (N)| [ru](http://e-maxx.ru/algo/rmq_linear) | :heavy_multiplication_x: |
 | Lowest Common Ancestor - Tarjan's off-line algorithm | [ru](http://e-maxx.ru/algo/lca_linear_offline) [en](http://e-maxx-eng.appspot.com/graph/lca_tarjan.html) | :heavy_check_mark: |
 | The minimum spanning tree. The prima algorithm in O (n^2) and O (m log n) | [ru](http://e-maxx.ru/algo/mst_prim) | :heavy_multiplication_x: |
