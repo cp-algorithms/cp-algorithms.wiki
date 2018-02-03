@@ -121,7 +121,7 @@
 | Lowest Common Ancestor | [ru](http://e-maxx.ru/algo/lca) [en](http://e-maxx-eng.appspot.com/graph/lca.html) | :heavy_check_mark: |
 | The lowest common ancestor. Finding a O (log N) with preprocessing O (N log N) (binary expansion method)| [ru](http://e-maxx.ru/algo/lca_simpler) | :heavy_multiplication_x: |
 | Lowest Common Ancestor - Farach-Colton and Bender algorithm| [ru](http://e-maxx.ru/algo/lca_linear) [en](https://e-maxx-eng.appspot.com/graph/lca_farachcoltonbender.md) | :heavy_check_mark: |
-| The task of RMQ (Range Minimum Query minimum on the interval). A solution in O (1) preprocessing O (N)| [ru](http://e-maxx.ru/algo/rmq_linear) [en](https://e-maxx-eng.appspot.com/graph/rmq_linear.html) | :heavy_multiplication_x: |
+| The task of RMQ (Range Minimum Query minimum on the interval). A solution in O (1) preprocessing O (N)| [ru](http://e-maxx.ru/algo/rmq_linear) [en](https://e-maxx-eng.appspot.com/graph/rmq_linear.html) | :heavy_check_mark: |
 | Lowest Common Ancestor - Tarjan's off-line algorithm | [ru](http://e-maxx.ru/algo/lca_linear_offline) [en](http://e-maxx-eng.appspot.com/graph/lca_tarjan.html) | :heavy_check_mark: |
 | The minimum spanning tree. The prima algorithm in O (n^2) and O (m log n) | [ru](http://e-maxx.ru/algo/mst_prim) | :heavy_multiplication_x: |
 | Minimum Spanning Tree - Kruskal | [ru](http://e-maxx.ru/algo/mst_kruskal) [en](http://e-maxx-eng.appspot.com/graph/mst_kruskal.html) | :heavy_check_mark: |
