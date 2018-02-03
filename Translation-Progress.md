@@ -1,4 +1,4 @@
-# Translation Progress (70.5 / 145 + 5)
+# Translation Progress (71.5 / 145 + 5)
 
 | Article | Links ru/en | Progress |
 | :------ | :---------: | :------: |
@@ -57,12 +57,12 @@
 | Gauss & Determinant | [ru](http://e-maxx.ru/algo/determinant_gauss) [en](http://e-maxx-eng.appspot.com/linear_algebra/determinant-gauss.html) | :heavy_check_mark: |
 | Kraut & Determinant | [en](http://e-maxx-eng.appspot.com/linear_algebra/determinant-kraut.html) | :new: |
 | Finding rank of a matrix in O (N^3)| [ru](http://e-maxx.ru/algo/matrix_rank) | :heavy_multiplication_x: |
-| **Combinatorics** | | 3/9 |
+| **Combinatorics** | | 4/9 |
 | The Inclusion-Exclusion Principle | [ru](http://e-maxx.ru/algo/inclusion_exclusion_principle) [en](http://e-maxx-eng.appspot.com/combinatorics/inclusion-exclusion.html) | :heavy_check_mark: |
 | Binomial Coefficients | [ru](http://e-maxx.ru/algo/binomial_coeff) [en](http://e-maxx-eng.appspot.com/combinatorics/binomial-coefficients.html) | :heavy_check_mark: |
 | Catalan Numbers | [ru](http://e-maxx.ru/algo/catalan_numbers) [en](http://e-maxx-eng.appspot.com/combinatorics/catalan-numbers.html) | :heavy_check_mark: |
 | Necklaces  | [ru](http://e-maxx.ru/algo/necklace_colouring) | :heavy_multiplication_x: |
-| The placement of elephants on the chess Board| [ru](http://e-maxx.ru/algo/bishops_arrangement) | :heavy_multiplication_x: |
+| The placement of bishops on the chessboard| [ru](http://e-maxx.ru/algo/bishops_arrangement) [en](https://e-maxx-eng.appspot.com/combinatorics/bishops-on-chessboard.html) | :heavy_check_mark: |
 | A correct bracket sequence. Finding the lexicographically next, the K-th, the determination of the number  | [ru](http://e-maxx.ru/algo/bracket_sequences) | :heavy_multiplication_x: |
 | The number of labeled graphs, connected labeled graphs, labeled graphs with K components of connectedness  | [ru](http://e-maxx.ru/algo/counting_connected_graphs) | :heavy_multiplication_x: |
 | Generating combinations of N elements| [ru](http://e-maxx.ru/algo/generating_combinations) | :heavy_multiplication_x: |
