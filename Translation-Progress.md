@@ -1,4 +1,4 @@
-# Translation Progress (72.5 / 145 + 5)
+# Translation Progress (73.5 / 145 + 5)
 
 | Article | Links ru/en | Progress |
 | :------ | :---------: | :------: |
@@ -100,7 +100,7 @@
 | Finding common tangents to two circles  | [ru](http://e-maxx.ru/algo/circle_tangents) | :heavy_multiplication_x: |
 | Find the pairs of intersecting line segments sweep out a direct algorithm in O (N log N)  | [ru](http://e-maxx.ru/algo/intersecting_segments) | :heavy_multiplication_x: |
 | Convex hull trick and Li Chao tree | [en](http://e-maxx-eng.appspot.com/geometry/convex_hull_trick.html) | :new: |
-| **Graphs** | | 22/51 |
+| **Graphs** | | 23/51 |
 | Breadth First Search | [ru](http://e-maxx.ru/algo/bfs) [en](http://e-maxx-eng.appspot.com/graph/breadth-first-search.html) | :heavy_check_mark: |
 | Depth First Search | [ru](http://e-maxx.ru/algo/dfs) [en](http://e-maxx-eng.appspot.com/graph/depth-first-search.html) | :heavy_check_mark: |
 | Bipartite Graph Check | [ru](http://e-maxx.ru/algo/bipartite_checking) [en](http://e-maxx-eng.appspot.com/graph/bipartite-check.html) | :heavy_check_mark: |
@@ -108,7 +108,7 @@
 | Topological Sorting | [ru](http://e-maxx.ru/algo/topological_sort) [en](http://e-maxx-eng.appspot.com/graph/topological-sort.html) | :heavy_check_mark: |
 | Finding Bridges in O(N+M) | [ru](http://e-maxx.ru/algo/bridge_searching) [en](http://e-maxx-eng.appspot.com/graph/bridge-searching.html) | :heavy_check_mark: |
 | Finding Articulation Points in O(N+M) | [ru](http://e-maxx.ru/algo/cutpoints) [en](http://e-maxx-eng.appspot.com/graph/cutpoints.html) | :heavy_check_mark: |
-| Search bridges online O(1) average | [ru](http://e-maxx.ru/algo/bridge_searching_online) | :heavy_multiplication_x: |
+| Finding Bridges Online | [ru](http://e-maxx.ru/algo/bridge_searching_online) [en](https://e-maxx-eng.appspot.com/graph/bridge-searching-online.html) | :heavy_check_mark: |
 | Checking a graph for acyclicity and finding a cycle in O(M) | [ru](http://e-maxx.ru/algo/finding_cycle) [en](http://e-maxx-eng.appspot.com/graph/finding-cycle.html) | :heavy_check_mark: |
 | Finding a Negative Cycle in the Graph | [ru](http://e-maxx.ru/algo/negative_cycle) [en](http://e-maxx-eng.appspot.com/graph/finding-negative-cycle-in-graph.html) | :heavy_check_mark: |
 | Floyd-Warshall - finding all shortest paths | [ru](http://e-maxx.ru/algo/floyd_warshall_algorithm) [en](http://e-maxx-eng.appspot.com/graph/all-pair-shortest-path-floyd-warshall.html) | :heavy_check_mark: |
