@@ -1,4 +1,4 @@
-# Translation Progress (73.5 / 145 + 5)
+# Translation Progress (74.5 / 145 + 5)
 
 | Article | Links ru/en | Progress |
 | :------ | :---------: | :------: |
@@ -100,7 +100,7 @@
 | Finding common tangents to two circles  | [ru](http://e-maxx.ru/algo/circle_tangents) | :heavy_multiplication_x: |
 | Find the pairs of intersecting line segments sweep out a direct algorithm in O (N log N)  | [ru](http://e-maxx.ru/algo/intersecting_segments) | :heavy_multiplication_x: |
 | Convex hull trick and Li Chao tree | [en](http://e-maxx-eng.appspot.com/geometry/convex_hull_trick.html) | :new: |
-| **Graphs** | | 23/51 |
+| **Graphs** | | 24/51 |
 | Breadth First Search | [ru](http://e-maxx.ru/algo/bfs) [en](http://e-maxx-eng.appspot.com/graph/breadth-first-search.html) | :heavy_check_mark: |
 | Depth First Search | [ru](http://e-maxx.ru/algo/dfs) [en](http://e-maxx-eng.appspot.com/graph/depth-first-search.html) | :heavy_check_mark: |
 | Bipartite Graph Check | [ru](http://e-maxx.ru/algo/bipartite_checking) [en](http://e-maxx-eng.appspot.com/graph/bipartite-check.html) | :heavy_check_mark: |
@@ -112,7 +112,7 @@
 | Checking a graph for acyclicity and finding a cycle in O(M) | [ru](http://e-maxx.ru/algo/finding_cycle) [en](http://e-maxx-eng.appspot.com/graph/finding-cycle.html) | :heavy_check_mark: |
 | Finding a Negative Cycle in the Graph | [ru](http://e-maxx.ru/algo/negative_cycle) [en](http://e-maxx-eng.appspot.com/graph/finding-negative-cycle-in-graph.html) | :heavy_check_mark: |
 | Floyd-Warshall - finding all shortest paths | [ru](http://e-maxx.ru/algo/floyd_warshall_algorithm) [en](http://e-maxx-eng.appspot.com/graph/all-pair-shortest-path-floyd-warshall.html) | :heavy_check_mark: |
-| Counting the number of paths with a fixed length between all pairs of vertices, finding the shortest paths of a fixed length in O (n^3 log k) | [ru](http://e-maxx.ru/algo/fixed_length_paths) | :heavy_multiplication_x: |
+| Number of paths of fixed length / Shortest paths of fixed length | [ru](http://e-maxx.ru/algo/fixed_length_paths) [en](https://e-maxx-eng.appspot.com/graph/fixed_length_paths.html) | :heavy_check_mark: |
 | Dijkstra - finding shortests paths from given vertex | [ru](http://e-maxx.ru/algo/dijkstra) [en](http://e-maxx-eng.appspot.com/graph/dijkstra.html) | :heavy_check_mark: |
 | Dijkstra's algorithm for sparse graph find shortest paths from a given vertex to all other vertices in O (M log N) | [ru](http://e-maxx.ru/algo/dijkstra_sparse) | :heavy_multiplication_x: |
 | Bellman-Ford - finding shortests paths with negative weights | [ru](http://e-maxx.ru/algo/ford_bellman) [en](http://e-maxx-eng.appspot.com/graph/bellman_ford.html) | :heavy_check_mark: |
