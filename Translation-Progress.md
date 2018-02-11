@@ -1,4 +1,4 @@
-# Translation Progress (74.5 / 145 + 5)
+# Translation Progress (74.5 / 145 + 6)
 
 | Article | Links ru/en | Progress |
 | :------ | :---------: | :------: |
@@ -74,7 +74,8 @@
 | Integration by Simpson's formula  | [ru](http://e-maxx.ru/algo/simpson_integrating) | :heavy_multiplication_x: |
 | Ternary Search | [ru](http://e-maxx.ru/algo/ternary_search) [en](http://e-maxx-eng.appspot.com/num_methods/ternary_search.html) | :heavy_check_mark: |
 | Newton's method for finding roots | [ru](http://e-maxx.ru/algo/roots_newton) [en](http://e-maxx-eng.appspot.com/num_methods/roots_newton.html) | :heavy_check_mark: |
-| **Geometry** | | 7/23 + 2 |
+| **Geometry** | | 7/23 + 3 |
+| Basic Geometry | [en](https://e-maxx-eng.appspot.com/geometry/basic-geometry.html) | :new: |
 | Length of the union of intervals on a line in O(N log N) | [ru](http://e-maxx.ru/algo/length_of_segments_union) [en](http://e-maxx-eng.appspot.com/geometry/length-of-segments-union.html) | :heavy_check_mark: |
 | Oriented area of a triangle and predicate "clockwise" | [ru](http://e-maxx.ru/algo/oriented_area) [en](http://e-maxx-eng.appspot.com/geometry/oriented-triangle-area.html) | :heavy_check_mark: |
 | Test two segments for intersection  | [ru](http://e-maxx.ru/algo/segments_intersection_checking) | :heavy_multiplication_x: |
