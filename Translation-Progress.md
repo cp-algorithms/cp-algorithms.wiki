@@ -1,4 +1,4 @@
-# Translation Progress (74.5 / 145 + 7)
+# Translation Progress (75.5 / 145 + 7)
 
 | Article | Links ru/en | Progress |
 | :------ | :---------: | :------: |
@@ -102,7 +102,7 @@
 | Finding common tangents to two circles  | [ru](http://e-maxx.ru/algo/circle_tangents) | :heavy_multiplication_x: |
 | Find the pairs of intersecting line segments sweep out a direct algorithm in O (N log N)  | [ru](http://e-maxx.ru/algo/intersecting_segments) | :heavy_multiplication_x: |
 | Convex hull trick and Li Chao tree | [en](http://e-maxx-eng.appspot.com/geometry/convex_hull_trick.html) | :new: |
-| **Graphs** | | 24/51 |
+| **Graphs** | | 25/51 |
 | Breadth First Search | [ru](http://e-maxx.ru/algo/bfs) [en](http://e-maxx-eng.appspot.com/graph/breadth-first-search.html) | :heavy_check_mark: |
 | Depth First Search | [ru](http://e-maxx.ru/algo/dfs) [en](http://e-maxx-eng.appspot.com/graph/depth-first-search.html) | :heavy_check_mark: |
 | Bipartite Graph Check | [ru](http://e-maxx.ru/algo/bipartite_checking) [en](http://e-maxx-eng.appspot.com/graph/bipartite-check.html) | :heavy_check_mark: |
@@ -125,7 +125,7 @@
 | Lowest Common Ancestor - Farach-Colton and Bender algorithm| [ru](http://e-maxx.ru/algo/lca_linear) [en](https://e-maxx-eng.appspot.com/graph/lca_farachcoltonbender.md) | :heavy_check_mark: |
 | RMQ using LCA | [ru](http://e-maxx.ru/algo/rmq_linear) [en](https://e-maxx-eng.appspot.com/graph/rmq_linear.html) | :heavy_check_mark: |
 | Lowest Common Ancestor - Tarjan's off-line algorithm | [ru](http://e-maxx.ru/algo/lca_linear_offline) [en](http://e-maxx-eng.appspot.com/graph/lca_tarjan.html) | :heavy_check_mark: |
-| The minimum spanning tree. The prima algorithm in O (n^2) and O (m log n) | [ru](http://e-maxx.ru/algo/mst_prim) | :heavy_multiplication_x: |
+| Minimum Spanning Tree - Prim's algorithm | [ru](http://e-maxx.ru/algo/mst_prim) [en](https://e-maxx-eng.appspot.com/graph/mst_prim.html) | :heavy_check_mark: |
 | Minimum Spanning Tree - Kruskal | [ru](http://e-maxx.ru/algo/mst_kruskal) [en](http://e-maxx-eng.appspot.com/graph/mst_kruskal.html) | :heavy_check_mark: |
 | Minimum Spanning Tree - Kruskal with Disjoint Set Union | [ru](http://e-maxx.ru/algo/mst_kruskal_with_dsu) [en](http://e-maxx-eng.appspot.com/graph/mst_kruskal_with_dsu.html) | :heavy_check_mark: |
 | Prufer Code. Cayley Formula. The number of ways to make the graph connected | [ru](http://e-maxx.ru/algo/prufer_code_cayley_formula) | :heavy_multiplication_x: |
