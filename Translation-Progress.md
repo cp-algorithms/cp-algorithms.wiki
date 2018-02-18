@@ -73,6 +73,7 @@
 | Theory Spraga Grande. Nim  | [ru](http://e-maxx.ru/algo/sprague_grundy) | :heavy_multiplication_x: |
 | **Numerical Methods** | | 2/3 |
 | Integration by Simpson's formula  | [ru](http://e-maxx.ru/algo/simpson_integrating) | :heavy_multiplication_x: |
+| Binary Search |  | :heavy_multiplication_x: |
 | Ternary Search | [ru](http://e-maxx.ru/algo/ternary_search) [en](http://e-maxx-eng.appspot.com/num_methods/ternary_search.html) | :heavy_check_mark: |
 | Newton's method for finding roots | [ru](http://e-maxx.ru/algo/roots_newton) [en](http://e-maxx-eng.appspot.com/num_methods/roots_newton.html) | :heavy_check_mark: |
 | **Geometry** | | 7/23 + 3 |
