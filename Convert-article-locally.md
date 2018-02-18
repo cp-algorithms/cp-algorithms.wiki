@@ -14,8 +14,8 @@ You need to be in the `src` directory of the repo.
 
 To PDF: 
 
-`sed -e "s@&imgroot&@../img@g;s@\\\\{@\\{@g;s@\\\\}@\\}@g" graph/mst_kruskal.md | pandoc -o converted.pdf`
+`sed -e 's@&imgroot&@../img@g;s@\\\\{@\\{@g;s@\\\\}@\\}@g;s@\(```cpp\)\s\S\+@\1@g' graph/mst_kruskal.md | pandoc -o converted.pdf`
 
 To HTML: 
 
-`sed -e "s@&imgroot&@../img@g;s@\\\\{@\\{@g;s@\\\\}@\\}@g" graph/mst_kruskal.md | pandoc -s --mathjax -o converted.html`
+`sed -e 's@&imgroot&@../img@g;s@\\\\{@\\{@g;s@\\\\}@\\}@g;s@\(```cpp\)\s\S\+@\1@g' graph/mst_kruskal.md | pandoc -s --mathjax -o converted.html`
