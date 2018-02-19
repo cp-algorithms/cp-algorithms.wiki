@@ -1,4 +1,4 @@
-# Translation Progress (75.5 / 145 + 7)
+# Translation Progress (76.5 / 145 + 7)
 
 | Article | Links ru/en | Progress |
 | :------ | :---------: | :------: |
@@ -103,7 +103,7 @@
 | Finding common tangents to two circles  | [ru](http://e-maxx.ru/algo/circle_tangents) | :heavy_multiplication_x: |
 | Find the pairs of intersecting line segments sweep out a direct algorithm in O (N log N)  | [ru](http://e-maxx.ru/algo/intersecting_segments) | :heavy_multiplication_x: |
 | Convex hull trick and Li Chao tree | [en](http://e-maxx-eng.appspot.com/geometry/convex_hull_trick.html) | :new: |
-| **Graphs** | | 25/51 |
+| **Graphs** | | 26/51 |
 | Breadth First Search | [ru](http://e-maxx.ru/algo/bfs) [en](http://e-maxx-eng.appspot.com/graph/breadth-first-search.html) | :heavy_check_mark: |
 | Depth First Search | [ru](http://e-maxx.ru/algo/dfs) [en](http://e-maxx-eng.appspot.com/graph/depth-first-search.html) | :heavy_check_mark: |
 | Bipartite Graph Check | [ru](http://e-maxx.ru/algo/bipartite_checking) [en](http://e-maxx-eng.appspot.com/graph/bipartite-check.html) | :heavy_check_mark: |
@@ -132,7 +132,7 @@
 | Prufer Code. Cayley Formula. The number of ways to make the graph connected | [ru](http://e-maxx.ru/algo/prufer_code_cayley_formula) | :heavy_multiplication_x: |
 | Finding Eulerian path or Eulerian cycle is O (M)| [ru](http://e-maxx.ru/algo/euler_path) | :heavy_multiplication_x: |
 | Strongly Connected Components and Condensation Graph | [ru](http://e-maxx.ru/algo/strong_connected_components) [en](http://e-maxx-eng.appspot.com/graph/strongly-connected-components.html) | :heavy_check_mark: |
-| Algorithm the Edmonds-Karp finding a maximum flow in O (N M^2)| [ru](http://e-maxx.ru/algo/edmonds_karp) | :heavy_multiplication_x: |
+| Maximum Flow - Ford-Fulkerson and Edmonds-Karp | [ru](http://e-maxx.ru/algo/edmonds_karp) [en](https://e-maxx-eng.appspot.com/graph/edmonds_karp.html) | :heavy_check_mark: |
 | Method Push preporuka finding a maximum flow in O (N^4)| [ru](http://e-maxx.ru/algo/preflow_push) | :heavy_multiplication_x: |
 | The modification of the Push preporuka in O (N^3)| [ru](http://e-maxx.ru/algo/preflow_push_faster) | :heavy_multiplication_x: |
 | Flow restrictions| [ru](http://e-maxx.ru/algo/flow_with_limits) | :heavy_multiplication_x: |
