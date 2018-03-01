@@ -1,4 +1,4 @@
-# Translation Progress (78.5 / 145 + 7)
+# Translation Progress (82.5 / 145 + 7)
 
 | Article | Links ru/en | Progress |
 | :------ | :---------: | :------: |
@@ -103,7 +103,7 @@
 | Finding common tangents to two circles  | [ru](http://e-maxx.ru/algo/circle_tangents) | :heavy_multiplication_x: |
 | Find the pairs of intersecting line segments sweep out a direct algorithm in O (N log N)  | [ru](http://e-maxx.ru/algo/intersecting_segments) | :heavy_multiplication_x: |
 | Convex hull trick and Li Chao tree | [en](http://e-maxx-eng.appspot.com/geometry/convex_hull_trick.html) | :new: |
-| **Graphs** | | 28/51 |
+| **Graphs** | | 32/51 |
 | Breadth First Search | [ru](http://e-maxx.ru/algo/bfs) [en](http://e-maxx-eng.appspot.com/graph/breadth-first-search.html) | :heavy_check_mark: |
 | Depth First Search | [ru](http://e-maxx.ru/algo/dfs) [en](http://e-maxx-eng.appspot.com/graph/depth-first-search.html) | :heavy_check_mark: |
 | Bipartite Graph Check | [ru](http://e-maxx.ru/algo/bipartite_checking) [en](http://e-maxx-eng.appspot.com/graph/bipartite-check.html) | :heavy_check_mark: |
@@ -134,7 +134,7 @@
 | Strongly Connected Components and Condensation Graph | [ru](http://e-maxx.ru/algo/strong_connected_components) [en](http://e-maxx-eng.appspot.com/graph/strongly-connected-components.html) | :heavy_check_mark: |
 | Maximum Flow - Ford-Fulkerson and Edmonds-Karp | [ru](http://e-maxx.ru/algo/edmonds_karp) [en](https://e-maxx-eng.appspot.com/graph/edmonds_karp.html) | :heavy_check_mark: |
 | Maximum Flow - Push-relabel method | [ru](http://e-maxx.ru/algo/preflow_push) [en](https://e-maxx-eng.appspot.com/graph/push-relabel.html) | :heavy_check_mark: |
-| The modification of the Push preporuka in O (N^3)| [ru](http://e-maxx.ru/algo/preflow_push_faster) | :heavy_multiplication_x: |
+| Maximum flow - Push-relabel method improved | [ru](http://e-maxx.ru/algo/preflow_push_faster) [en](https://e-maxx-eng.appspot.com/graph/push-relabel-faster.html) | :heavy_check_mark: |
 | Flows with demands | [ru](http://e-maxx.ru/algo/flow_with_limits) [en](https://e-maxx-eng.appspot.com/graph/flow_with_demands.html) | :heavy_check_mark: |
 | The flow of minimum cost (min-cost-flow). The algorithm increases routes in O (N^3 M)| [ru](http://e-maxx.ru/algo/min_cost_flow) | :heavy_multiplication_x: |
 | Assignment problem. Solution using min-cost-flow in O (N^5)| [ru](http://e-maxx.ru/algo/assignment_mincostflow) | :heavy_multiplication_x: |
@@ -147,9 +147,9 @@
 | Edmonds algorithm finds the maximum matching in arbitrary graphs in O (N^3) | [ru](http://e-maxx.ru/algo/matching_edmonds) | :heavy_multiplication_x: |
 | Coating of oriented paths in the acyclic graph | [ru](http://e-maxx.ru/algo/path_cover) | :heavy_multiplication_x: |
 | Matrix Tattoo. A randomized algorithm for finding maximum matching in an arbitrary graph | [ru](http://e-maxx.ru/algo/tutte_matrix) | :heavy_multiplication_x: |
-| Rib connectedness. Properties and finding | [ru](http://e-maxx.ru/algo/rib_connectivity) | :heavy_multiplication_x: |
-| The vertex connectivity. Properties and finding | [ru](http://e-maxx.ru/algo/vertex_connectivity) | :heavy_multiplication_x: |
-| The construction of the graph with specified values of the vertex and edge connectivity and minimum degree of vertices | [ru](http://e-maxx.ru/algo/connectivity_back_problem) | :heavy_multiplication_x: |
+| Edge connectivity | [ru](http://e-maxx.ru/algo/rib_connectivity) [en](https://e-maxx-eng.appspot.com/graph/edge_vertex_connectivity.html) | :heavy_check_mark: |
+| Vertex connectivity | [ru](http://e-maxx.ru/algo/vertex_connectivity) [en](https://e-maxx-eng.appspot.com/graph/edge_vertex_connectivity.html) | :heavy_check_mark: |
+| Construction of graph with given edge connectivity, vertex connectivity, and minimum degree | [ru](http://e-maxx.ru/algo/connectivity_back_problem) [en](https://e-maxx-eng.appspot.com/graph/edge_vertex_connectivity.html) | :heavy_check_mark: |
 | The inverse problem SSSP (inverse-SSSP - inverse shortest paths from one vertex) in O (M)| [ru](http://e-maxx.ru/algo/inverse_sssp) | :heavy_multiplication_x: |
 | Inverse MST (inverse-MST - inverse of the minimum core) in O (N M^2)| [ru](http://e-maxx.ru/algo/inverse_mst) | :heavy_multiplication_x: |
 | Paint the edges of the tree (data structure) in O (log N)| [ru](http://e-maxx.ru/algo/tree_painting) | :heavy_multiplication_x: |
