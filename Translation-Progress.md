@@ -66,7 +66,7 @@
 | A correct bracket sequence. Finding the lexicographically next, the K-th, the determination of the number  | [ru](http://e-maxx.ru/algo/bracket_sequences) | :heavy_multiplication_x: |
 | The number of labeled graphs, connected labeled graphs, labeled graphs with K components of connectedness  | [ru](http://e-maxx.ru/algo/counting_connected_graphs) | :heavy_multiplication_x: |
 | Generating combinations of N elements| [ru](http://e-maxx.ru/algo/generating_combinations) | :heavy_multiplication_x: |
-| Lemma Of Burnside. The Polya Theorem  | [ru](http://e-maxx.ru/algo/burnside_polya) [en](https://e-maxx-eng.appspot.com/combinatorics/burnside.html) | :heavy_check_mark: |
+| Burnside's lemma / Pólya enumeration theorem | [ru](http://e-maxx.ru/algo/burnside_polya) [en](https://e-maxx-eng.appspot.com/combinatorics/burnside.html) | :heavy_check_mark: |
 | Stars and bars theorem | [en](https://e-maxx-eng.appspot.com/combinatorics/stars_and_bars.html) | :new: |
 | **Game Theory** | | 0/2 |
 | Games on arbitrary graphs. Method retrospective analysis of O (M)| [ru](http://e-maxx.ru/algo/games_on_graphs) | :heavy_multiplication_x: |
