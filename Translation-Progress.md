@@ -1,4 +1,4 @@
-# Translation Progress (85.5 / 145 + 7)
+# Translation Progress (87.5 / 145 + 7)
 
 | Article | Links ru/en | Progress |
 | :------ | :---------: | :------: |
@@ -159,9 +159,9 @@
 | RMQ task (Range Minimum Query - the smallest element in an interval) | [ru](http://e-maxx.ru/algo/rmq) [en](http://e-maxx-eng.appspot.com/sequences/rmq.html) | :heavy_check_mark: |
 | Finding the longest increasing subsequence in O (N^2) and O (N log N)  | [ru](http://e-maxx.ru/algo/longest_increasing_subseq_log) | :heavy_multiplication_x: |
 | K-th order statistic in O(N) | [ru](http://e-maxx.ru/algo/kth_order_statistics) [en](http://e-maxx-eng.appspot.com/sequences/k-th.html) | :heavy_check_mark: |
-| **Schedules** | | 1/3 |
-| The task of the Johnson with one machine  | [ru](http://e-maxx.ru/algo/johnson_problem_1) | :heavy_multiplication_x: |
-| The challenge Johnson with two machines  | [ru](http://e-maxx.ru/algo/johnson_problem_2) | :heavy_multiplication_x: |
+| **Schedules** | | 3/3 |
+| Scheduling jobs on one machine | [ru](http://e-maxx.ru/algo/johnson_problem_1) [en](http://e-maxx-eng.appspot.com/schedules/schedule_one_machine.html) | :heavy_check_mark: |
+| Scheduling jobs on two machines | [ru](http://e-maxx.ru/algo/johnson_problem_2) [en](http://e-maxx-eng.appspot.com/schedules/schedule_two_machines.html) | :heavy_check_mark: |
 | The Optimal Schedule Of Jobs Given Their Deadlines And Durations | [ru](http://e-maxx.ru/algo/schedule_with_completion_duration) [en](http://e-maxx-eng.appspot.com/schedules/schedule-with-completion-duration.html) | :heavy_check_mark: |
 | **Miscellaneous** | | 1/4 |
 | Joseph's Problem  | [ru](http://e-maxx.ru/algo/joseph_problem) | :heavy_multiplication_x: |
