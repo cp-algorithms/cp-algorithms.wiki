@@ -123,7 +123,7 @@
 | Finding Connected Components | [ru](http://e-maxx.ru/algo/connected_components) [en](http://e-maxx-eng.appspot.com/graph/search-for-connected-components.html) | :heavy_check_mark: |
 | Lowest Common Ancestor | [ru](http://e-maxx.ru/algo/lca) [en](http://e-maxx-eng.appspot.com/graph/lca.html) | :heavy_check_mark: |
 | Lowest Common Ancestor - Binary Lifting | [ru](http://e-maxx.ru/algo/lca_simpler) [en](https://e-maxx-eng.appspot.com/graph/lca_binary_lifting.html) | :heavy_check_mark: |
-| Lowest Common Ancestor - Farach-Colton and Bender algorithm| [ru](http://e-maxx.ru/algo/lca_linear) [en](https://e-maxx-eng.appspot.com/graph/lca_farachcoltonbender.md) | :heavy_check_mark: |
+| Lowest Common Ancestor - Farach-Colton and Bender algorithm| [ru](http://e-maxx.ru/algo/lca_linear) [en](https://e-maxx-eng.appspot.com/graph/lca_farachcoltonbender.html) | :heavy_check_mark: |
 | RMQ using LCA | [ru](http://e-maxx.ru/algo/rmq_linear) [en](https://e-maxx-eng.appspot.com/graph/rmq_linear.html) | :heavy_check_mark: |
 | Lowest Common Ancestor - Tarjan's off-line algorithm | [ru](http://e-maxx.ru/algo/lca_linear_offline) [en](http://e-maxx-eng.appspot.com/graph/lca_tarjan.html) | :heavy_check_mark: |
 | Minimum Spanning Tree - Prim's algorithm | [ru](http://e-maxx.ru/algo/mst_prim) [en](https://e-maxx-eng.appspot.com/graph/mst_prim.html) | :heavy_check_mark: |
