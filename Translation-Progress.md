@@ -1,4 +1,4 @@
-# Translation Progress (89 / 145 + 7)
+# Translation Progress (90 / 145 + 7)
 
 | Article | Links ru/en | Progress |
 | :------ | :---------: | :------: |
@@ -39,7 +39,7 @@
 | **Dynamic Programming** | | 1/2 |
 | Dynamic Programming on Broken Profile. Problem "Parquet" | [ru](http://e-maxx.ru/algo/profile_dynamics) [en](http://e-maxx-eng.appspot.com/dynamic_programming/profile-dynamics.html) | :heavy_check_mark: |
 | Finding the largest zero submatrix in O (N M)  | [ru](http://e-maxx.ru/algo/maximum_zero_submatrix) | :heavy_multiplication_x: |
-| **String Processing** | | 8/12 |
+| **String Processing** | | 9/12 |
 | String Hashing | [ru](http://e-maxx.ru/algo/string_hashes) [en](http://e-maxx-eng.appspot.com/string/string-hashing.html) | :heavy_check_mark: |
 | Rabin-Karp for String Matching | [ru](http://e-maxx.ru/algo/rabin_karp) [en](http://e-maxx-eng.appspot.com/string/rabin-karp.html) | :heavy_check_mark: |
 | Expression parsing | [ru](http://e-maxx.ru/algo/expressions_parsing) [en](https://e-maxx-eng.appspot.com/string/expression_parsing.html) | :heavy_check_mark: |
@@ -49,7 +49,7 @@
 | Z-function | [ru](http://e-maxx.ru/algo/z_function) [en](http://e-maxx-eng.appspot.com/string/z-function.html) | :heavy_check_mark: |
 | Prefix function | [ru](http://e-maxx.ru/algo/prefix_function) [en](http://e-maxx-eng.appspot.com/string/prefix-function.html) |  :heavy_check_mark: |
 | Finding all sub-palindromes in O(N) | [ru](http://e-maxx.ru/algo/palindromes_count) [en](http://e-maxx-eng.appspot.com/string/manacher.html) | :heavy_check_mark: |
-| Decomposition Of Lyndon. Algorithm Of Duval. Finding the smallest cyclic shift O (N) time and O (1) memory  | [ru](http://e-maxx.ru/algo/duval_algorithm) | :heavy_multiplication_x: |
+| Lyndon factorization | [ru](http://e-maxx.ru/algo/duval_algorithm) [en](http://e-maxx-eng.appspot.com/string/lyndon_factorization.html) | :heavy_check_mark: |
 | Algorithm Aho-Corasick  | [ru](http://e-maxx.ru/algo/aho_corasick) | :heavy_multiplication_x: |
 | Search all tandem repeats in the string algorithm of the main-Lorentz (divide and conquer) with complexity O (N log N)  | [ru](http://e-maxx.ru/algo/string_tandems) | :heavy_multiplication_x: |
 | **Linear Algebra** | | 2/3 + 1 |
