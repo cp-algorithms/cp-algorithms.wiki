@@ -1,8 +1,8 @@
-# Translation Progress (90 / 145 + 7)
+# Translation Progress (93 / 145 + 7)
 
 | Article | Links ru/en | Progress |
 | :------ | :---------: | :------: |
-| **Algebra** | | 18/23 |
+| **Algebra** | | 19/23 |
 | Euler's Totient Function | [ru](http://e-maxx.ru/algo/euler_function) [en](http://e-maxx-eng.appspot.com/algebra/phi-function.html) | :heavy_check_mark: |
 | Euclidean algorithm for finding the GCD (greatest common divisor) | [ru](http://e-maxx.ru/algo/euclid_algorithm) [en](http://e-maxx-eng.appspot.com/algebra/euclid-algorithm.html) | :heavy_check_mark: |
 | Sieve of Eratosthenes | [ru](http://e-maxx.ru/algo/eratosthenes_sieve) [en](http://e-maxx-eng.appspot.com/algebra/sieve-of-eratosthenes.html) | :heavy_check_mark: |
@@ -25,7 +25,7 @@
 | The factorial N! modulo P in O (P log N) | [ru](http://e-maxx.ru/algo/modular_factorial) | :heavy_multiplication_x: |
 | BPSW test on the simplicity of numbers in O (log N)| [ru](http://e-maxx.ru/algo/bpsw) | :heavy_multiplication_x: |
 | Efficient algorithms for factorization: Pollard p-1 Pollard p, bent, Pollard Monte Carlo, Farm| [ru](http://e-maxx.ru/algo/factorization) | :heavy_multiplication_x: |
-| Fast Fourier transform in O (N log N). Applied to multiplying two polynomials or large numbers | [ru](http://e-maxx.ru/algo/fft_multiply) | :heavy_multiplication_x: |
+| Fast Fourier transform | [ru](http://e-maxx.ru/algo/fft_multiply) [en](https://e-maxx-eng.appspot.com/algebra/fft.html) | :heavy_check_mark: |
 | **Data Structures** | | 6/7 + 2 |
 | Disjoint Set Union | [ru](http://e-maxx.ru/algo/dsu) [en](http://e-maxx-eng.appspot.com/data_structures/disjoint_set_union.html) | :heavy_check_mark: |
 | Fenwick Tree | [ru](http://e-maxx.ru/algo/fenwick_tree) [en](http://e-maxx-eng.appspot.com/data_structures/fenwick.html) | :heavy_check_mark: |
@@ -39,7 +39,7 @@
 | **Dynamic Programming** | | 1/2 |
 | Dynamic Programming on Broken Profile. Problem "Parquet" | [ru](http://e-maxx.ru/algo/profile_dynamics) [en](http://e-maxx-eng.appspot.com/dynamic_programming/profile-dynamics.html) | :heavy_check_mark: |
 | Finding the largest zero submatrix in O (N M)  | [ru](http://e-maxx.ru/algo/maximum_zero_submatrix) | :heavy_multiplication_x: |
-| **String Processing** | | 9/12 |
+| **String Processing** | | 11/12 |
 | String Hashing | [ru](http://e-maxx.ru/algo/string_hashes) [en](http://e-maxx-eng.appspot.com/string/string-hashing.html) | :heavy_check_mark: |
 | Rabin-Karp for String Matching | [ru](http://e-maxx.ru/algo/rabin_karp) [en](http://e-maxx-eng.appspot.com/string/rabin-karp.html) | :heavy_check_mark: |
 | Expression parsing | [ru](http://e-maxx.ru/algo/expressions_parsing) [en](https://e-maxx-eng.appspot.com/string/expression_parsing.html) | :heavy_check_mark: |
@@ -50,8 +50,8 @@
 | Prefix function | [ru](http://e-maxx.ru/algo/prefix_function) [en](http://e-maxx-eng.appspot.com/string/prefix-function.html) |  :heavy_check_mark: |
 | Finding all sub-palindromes in O(N) | [ru](http://e-maxx.ru/algo/palindromes_count) [en](http://e-maxx-eng.appspot.com/string/manacher.html) | :heavy_check_mark: |
 | Lyndon factorization | [ru](http://e-maxx.ru/algo/duval_algorithm) [en](http://e-maxx-eng.appspot.com/string/lyndon_factorization.html) | :heavy_check_mark: |
-| Algorithm Aho-Corasick  | [ru](http://e-maxx.ru/algo/aho_corasick) | :heavy_multiplication_x: |
-| Search all tandem repeats in the string algorithm of the main-Lorentz (divide and conquer) with complexity O (N log N)  | [ru](http://e-maxx.ru/algo/string_tandems) | :heavy_multiplication_x: |
+| Aho-Corasick algorithm | [ru](http://e-maxx.ru/algo/aho_corasick) [en](https://e-maxx-eng.appspot.com/string/aho_corasick.html) | :heavy_check_mark: |
+| Finding repetitions | [ru](http://e-maxx.ru/algo/string_tandems) [en](https://e-maxx-eng.appspot.com/string/main_lorentz.html) | :heavy_check_mark: |
 | **Linear Algebra** | | 2/3 + 1 |
 | Gauss & System of Linear Equations | [ru](http://e-maxx.ru/algo/linear_systems_gauss) [en](http://e-maxx-eng.appspot.com/linear_algebra/linear-system-gauss.html) | :heavy_check_mark: |
 | Gauss & Determinant | [ru](http://e-maxx.ru/algo/determinant_gauss) [en](http://e-maxx-eng.appspot.com/linear_algebra/determinant-gauss.html) | :heavy_check_mark: |
