@@ -1,4 +1,4 @@
-# Translation Progress (93 / 145 + 7)
+# Translation Progress (96 / 145 + 7)
 
 | Article | Links ru/en | Progress |
 | :------ | :---------: | :------: |
@@ -57,19 +57,19 @@
 | Gauss & Determinant | [ru](http://e-maxx.ru/algo/determinant_gauss) [en](http://e-maxx-eng.appspot.com/linear_algebra/determinant-gauss.html) | :heavy_check_mark: |
 | Kraut & Determinant | [en](http://e-maxx-eng.appspot.com/linear_algebra/determinant-kraut.html) | :new: |
 | Finding rank of a matrix in O (N^3)| [ru](http://e-maxx.ru/algo/matrix_rank) | :heavy_multiplication_x: |
-| **Combinatorics** | | 6/9 + 1|
+| **Combinatorics** | | 7/9 + 1|
 | The Inclusion-Exclusion Principle | [ru](http://e-maxx.ru/algo/inclusion_exclusion_principle) [en](http://e-maxx-eng.appspot.com/combinatorics/inclusion-exclusion.html) | :heavy_check_mark: |
 | Binomial Coefficients | [ru](http://e-maxx.ru/algo/binomial_coeff) [en](http://e-maxx-eng.appspot.com/combinatorics/binomial-coefficients.html) | :heavy_check_mark: |
 | Catalan Numbers | [ru](http://e-maxx.ru/algo/catalan_numbers) [en](http://e-maxx-eng.appspot.com/combinatorics/catalan-numbers.html) | :heavy_check_mark: |
 | Necklaces  | [ru](http://e-maxx.ru/algo/necklace_colouring) [en](https://e-maxx-eng.appspot.com/combinatorics/burnside.html) | :heavy_check_mark: |
 | The placement of bishops on the chessboard| [ru](http://e-maxx.ru/algo/bishops_arrangement) [en](https://e-maxx-eng.appspot.com/combinatorics/bishops-on-chessboard.html) | :heavy_check_mark: |
-| A correct bracket sequence. Finding the lexicographically next, the K-th, the determination of the number  | [ru](http://e-maxx.ru/algo/bracket_sequences) | :heavy_multiplication_x: |
+| Balanced bracket sequences | [ru](http://e-maxx.ru/algo/bracket_sequences) [en](https://e-maxx-eng.appspot.com/combinatorics/bracket_sequences.html) | :heavy_check_mark: |
 | The number of labeled graphs, connected labeled graphs, labeled graphs with K components of connectedness  | [ru](http://e-maxx.ru/algo/counting_connected_graphs) | :heavy_multiplication_x: |
 | Generating combinations of N elements| [ru](http://e-maxx.ru/algo/generating_combinations) | :heavy_multiplication_x: |
 | Burnside's lemma / Pólya enumeration theorem | [ru](http://e-maxx.ru/algo/burnside_polya) [en](https://e-maxx-eng.appspot.com/combinatorics/burnside.html) | :heavy_check_mark: |
 | Stars and bars theorem | [en](https://e-maxx-eng.appspot.com/combinatorics/stars_and_bars.html) | :new: |
-| **Game Theory** | | 0/2 |
-| Games on arbitrary graphs. Method retrospective analysis of O (M)| [ru](http://e-maxx.ru/algo/games_on_graphs) | :heavy_multiplication_x: |
+| **Game Theory** | | 1/2 |
+| Games on arbitrary graphs | [ru](http://e-maxx.ru/algo/games_on_graphs) [en](https://e-maxx-eng.appspot.com/game_theory/games_on_graphs.html) | :heavy_check_mark: |
 | Theory Spraga Grande. Nim  | [ru](http://e-maxx.ru/algo/sprague_grundy) | :heavy_multiplication_x: |
 | **Numerical Methods** | | 2/3 |
 | Integration by Simpson's formula  | [ru](http://e-maxx.ru/algo/simpson_integrating) | :heavy_multiplication_x: |
@@ -103,7 +103,7 @@
 | Finding common tangents to two circles  | [ru](http://e-maxx.ru/algo/circle_tangents) | :heavy_multiplication_x: |
 | Find the pairs of intersecting line segments sweep out a direct algorithm in O (N log N)  | [ru](http://e-maxx.ru/algo/intersecting_segments) | :heavy_multiplication_x: |
 | Convex hull trick and Li Chao tree | [en](http://e-maxx-eng.appspot.com/geometry/convex_hull_trick.html) | :new: |
-| **Graphs** | | 33/51 |
+| **Graphs** | | 34/51 |
 | Breadth First Search | [ru](http://e-maxx.ru/algo/bfs) [en](http://e-maxx-eng.appspot.com/graph/breadth-first-search.html) | :heavy_check_mark: |
 | Depth First Search | [ru](http://e-maxx.ru/algo/dfs) [en](http://e-maxx-eng.appspot.com/graph/depth-first-search.html) | :heavy_check_mark: |
 | Bipartite Graph Check | [ru](http://e-maxx.ru/algo/bipartite_checking) [en](http://e-maxx-eng.appspot.com/graph/bipartite-check.html) | :heavy_check_mark: |
@@ -117,7 +117,7 @@
 | Floyd-Warshall - finding all shortest paths | [ru](http://e-maxx.ru/algo/floyd_warshall_algorithm) [en](http://e-maxx-eng.appspot.com/graph/all-pair-shortest-path-floyd-warshall.html) | :heavy_check_mark: |
 | Number of paths of fixed length / Shortest paths of fixed length | [ru](http://e-maxx.ru/algo/fixed_length_paths) [en](https://e-maxx-eng.appspot.com/graph/fixed_length_paths.html) | :heavy_check_mark: |
 | Dijkstra - finding shortests paths from given vertex | [ru](http://e-maxx.ru/algo/dijkstra) [en](http://e-maxx-eng.appspot.com/graph/dijkstra.html) | :heavy_check_mark: |
-| Dijkstra's algorithm for sparse graph find shortest paths from a given vertex to all other vertices in O (M log N) | [ru](http://e-maxx.ru/algo/dijkstra_sparse) | :heavy_multiplication_x: |
+| Dijkstra on sparse graphs | [ru](http://e-maxx.ru/algo/dijkstra_sparse) [en](https://e-maxx-eng.appspot.com/graph/dijkstra_sparse.html) | :heavy_check_mark: |
 | Bellman-Ford - finding shortests paths with negative weights | [ru](http://e-maxx.ru/algo/ford_bellman) [en](http://e-maxx-eng.appspot.com/graph/bellman_ford.html) | :heavy_check_mark: |
 | D´Esopo-Pape algorithm | [ru](http://e-maxx.ru/algo/levit_algorithm) [en](https://e-maxx-eng.appspot.com/graph/desopo_pape.html) | :heavy_check_mark: |
 | Finding Connected Components | [ru](http://e-maxx.ru/algo/connected_components) [en](http://e-maxx-eng.appspot.com/graph/search-for-connected-components.html) | :heavy_check_mark: |
