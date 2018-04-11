@@ -1,4 +1,4 @@
-# Translation Progress (96 / 145 + 7)
+# Translation Progress (99 / 145 + 7)
 
 | Article | Links ru/en | Progress |
 | :------ | :---------: | :------: |
@@ -26,7 +26,7 @@
 | BPSW test on the simplicity of numbers in O (log N)| [ru](http://e-maxx.ru/algo/bpsw) | :heavy_multiplication_x: |
 | Efficient algorithms for factorization: Pollard p-1 Pollard p, bent, Pollard Monte Carlo, Farm| [ru](http://e-maxx.ru/algo/factorization) | :heavy_multiplication_x: |
 | Fast Fourier transform | [ru](http://e-maxx.ru/algo/fft_multiply) [en](https://e-maxx-eng.appspot.com/algebra/fft.html) | :heavy_check_mark: |
-| **Data Structures** | | 6/7 + 2 |
+| **Data Structures** | | 7/7 + 2 |
 | Disjoint Set Union | [ru](http://e-maxx.ru/algo/dsu) [en](http://e-maxx-eng.appspot.com/data_structures/disjoint_set_union.html) | :heavy_check_mark: |
 | Fenwick Tree | [ru](http://e-maxx.ru/algo/fenwick_tree) [en](http://e-maxx-eng.appspot.com/data_structures/fenwick.html) | :heavy_check_mark: |
 | Sparse Table | [en](http://e-maxx-eng.appspot.com/data_structures/sparse-table.html) | :new: |
@@ -35,7 +35,7 @@
 | Sqrt Decomposition | [ru](http://e-maxx.ru/algo/sqrt_decomposition) [en](http://e-maxx-eng.appspot.com/data_structures/sqrt_decomposition.html) | :heavy_check_mark: |
 | Sqrt Tree | [en](http://e-maxx-eng.appspot.com/data_structures/sqrt-tree.html) | :new: |
 | Modification of stack / queue for finding the minimum in O(1) | [ru](http://e-maxx.ru/algo/stacks_for_minima) [en](http://e-maxx-eng.appspot.com/data_structures/stack_queue_modification.html) | :heavy_check_mark: |
-| Randomized heap | [ru](http://e-maxx.ru/algo/randomized_heap) | :heavy_multiplication_x: |
+| Randomized heap | [ru](http://e-maxx.ru/algo/randomized_heap) [en](https://e-maxx-eng.appspot.com/data_structures/randomized_heap.html) | :heavy_check_mark: |
 | **Dynamic Programming** | | 1/2 |
 | Dynamic Programming on Broken Profile. Problem "Parquet" | [ru](http://e-maxx.ru/algo/profile_dynamics) [en](http://e-maxx-eng.appspot.com/dynamic_programming/profile-dynamics.html) | :heavy_check_mark: |
 | Finding the largest zero submatrix in O (N M)  | [ru](http://e-maxx.ru/algo/maximum_zero_submatrix) | :heavy_multiplication_x: |
@@ -57,14 +57,14 @@
 | Gauss & Determinant | [ru](http://e-maxx.ru/algo/determinant_gauss) [en](http://e-maxx-eng.appspot.com/linear_algebra/determinant-gauss.html) | :heavy_check_mark: |
 | Kraut & Determinant | [en](http://e-maxx-eng.appspot.com/linear_algebra/determinant-kraut.html) | :new: |
 | Finding rank of a matrix in O (N^3)| [ru](http://e-maxx.ru/algo/matrix_rank) | :heavy_multiplication_x: |
-| **Combinatorics** | | 7/9 + 1|
+| **Combinatorics** | | 8/9 + 1|
 | The Inclusion-Exclusion Principle | [ru](http://e-maxx.ru/algo/inclusion_exclusion_principle) [en](http://e-maxx-eng.appspot.com/combinatorics/inclusion-exclusion.html) | :heavy_check_mark: |
 | Binomial Coefficients | [ru](http://e-maxx.ru/algo/binomial_coeff) [en](http://e-maxx-eng.appspot.com/combinatorics/binomial-coefficients.html) | :heavy_check_mark: |
 | Catalan Numbers | [ru](http://e-maxx.ru/algo/catalan_numbers) [en](http://e-maxx-eng.appspot.com/combinatorics/catalan-numbers.html) | :heavy_check_mark: |
 | Necklaces  | [ru](http://e-maxx.ru/algo/necklace_colouring) [en](https://e-maxx-eng.appspot.com/combinatorics/burnside.html) | :heavy_check_mark: |
 | The placement of bishops on the chessboard| [ru](http://e-maxx.ru/algo/bishops_arrangement) [en](https://e-maxx-eng.appspot.com/combinatorics/bishops-on-chessboard.html) | :heavy_check_mark: |
 | Balanced bracket sequences | [ru](http://e-maxx.ru/algo/bracket_sequences) [en](https://e-maxx-eng.appspot.com/combinatorics/bracket_sequences.html) | :heavy_check_mark: |
-| The number of labeled graphs, connected labeled graphs, labeled graphs with K components of connectedness  | [ru](http://e-maxx.ru/algo/counting_connected_graphs) | :heavy_multiplication_x: |
+| Counting labeled graphs | [ru](http://e-maxx.ru/algo/counting_connected_graphs) [en](https://e-maxx-eng.appspot.com/combinatorics/counting_labeled_graphs.html) | :heavy_check_mark: |
 | Generating combinations of N elements| [ru](http://e-maxx.ru/algo/generating_combinations) | :heavy_multiplication_x: |
 | Burnside's lemma / Pólya enumeration theorem | [ru](http://e-maxx.ru/algo/burnside_polya) [en](https://e-maxx-eng.appspot.com/combinatorics/burnside.html) | :heavy_check_mark: |
 | Stars and bars theorem | [en](https://e-maxx-eng.appspot.com/combinatorics/stars_and_bars.html) | :new: |
@@ -103,7 +103,7 @@
 | Finding common tangents to two circles  | [ru](http://e-maxx.ru/algo/circle_tangents) | :heavy_multiplication_x: |
 | Find the pairs of intersecting line segments sweep out a direct algorithm in O (N log N)  | [ru](http://e-maxx.ru/algo/intersecting_segments) | :heavy_multiplication_x: |
 | Convex hull trick and Li Chao tree | [en](http://e-maxx-eng.appspot.com/geometry/convex_hull_trick.html) | :new: |
-| **Graphs** | | 34/51 |
+| **Graphs** | | 35/51 |
 | Breadth First Search | [ru](http://e-maxx.ru/algo/bfs) [en](http://e-maxx-eng.appspot.com/graph/breadth-first-search.html) | :heavy_check_mark: |
 | Depth First Search | [ru](http://e-maxx.ru/algo/dfs) [en](http://e-maxx-eng.appspot.com/graph/depth-first-search.html) | :heavy_check_mark: |
 | Bipartite Graph Check | [ru](http://e-maxx.ru/algo/bipartite_checking) [en](http://e-maxx-eng.appspot.com/graph/bipartite-check.html) | :heavy_check_mark: |
@@ -129,7 +129,7 @@
 | Minimum Spanning Tree - Prim's algorithm | [ru](http://e-maxx.ru/algo/mst_prim) [en](https://e-maxx-eng.appspot.com/graph/mst_prim.html) | :heavy_check_mark: |
 | Minimum Spanning Tree - Kruskal | [ru](http://e-maxx.ru/algo/mst_kruskal) [en](http://e-maxx-eng.appspot.com/graph/mst_kruskal.html) | :heavy_check_mark: |
 | Minimum Spanning Tree - Kruskal with Disjoint Set Union | [ru](http://e-maxx.ru/algo/mst_kruskal_with_dsu) [en](http://e-maxx-eng.appspot.com/graph/mst_kruskal_with_dsu.html) | :heavy_check_mark: |
-| Prufer Code. Cayley Formula. The number of ways to make the graph connected | [ru](http://e-maxx.ru/algo/prufer_code_cayley_formula) | :heavy_multiplication_x: |
+| Prüfer Code | [ru](http://e-maxx.ru/algo/prufer_code_cayley_formula) [en](https://e-maxx-eng.appspot.com/graph/pruefer_code.html) | :heavy_check_mark: |
 | Finding Eulerian path or Eulerian cycle is O (M)| [ru](http://e-maxx.ru/algo/euler_path) | :heavy_multiplication_x: |
 | Strongly Connected Components and Condensation Graph | [ru](http://e-maxx.ru/algo/strong_connected_components) [en](http://e-maxx-eng.appspot.com/graph/strongly-connected-components.html) | :heavy_check_mark: |
 | Maximum Flow - Ford-Fulkerson and Edmonds-Karp | [ru](http://e-maxx.ru/algo/edmonds_karp) [en](https://e-maxx-eng.appspot.com/graph/edmonds_karp.html) | :heavy_check_mark: |
