@@ -10,7 +10,7 @@
 | Binary Exponentiation | [ru](http://e-maxx.ru/algo/binary_pow) [en](http://e-maxx-eng.appspot.com/algebra/binary-exp.html) | :heavy_check_mark: |
 | Balanced Ternary | [ru](http://e-maxx.ru/algo/balanced_ternary) [en](http://e-maxx-eng.appspot.com/algebra/balanced-ternary.html) | :heavy_check_mark: |
 | Linear Diophantine Equations | [ru](http://e-maxx.ru/algo/diofant_2_equation) [en](http://e-maxx-eng.appspot.com/algebra/linear-diophantine-equation.html) | :heavy_check_mark: |
-| Modular linear equation of the first order | [ru](http://e-maxx.ru/algo/diofant_1_equation) | :heavy_multiplication_x: |
+| Modular linear equation of the first order | [ru](http://e-maxx.ru/algo/diofant_1_equation) | (:heavy_check_mark:) |
 | Modular Inverse | [ru](http://e-maxx.ru/algo/reverse_element) [en](http://e-maxx-eng.appspot.com/algebra/module-inverse.html) | :heavy_check_mark: |
 | Chinese Remainder Theorem | [ru](http://e-maxx.ru/algo/chinese_theorem) [en](http://e-maxx-eng.appspot.com/algebra/chinese-remainder-theorem.html) | :heavy_check_mark: |
 | Primitive Root | [ru](http://e-maxx.ru/algo/primitive_root) [en](http://e-maxx-eng.appspot.com/algebra/primitive-root.html) | :heavy_check_mark: |
@@ -65,7 +65,7 @@
 | The placement of bishops on the chessboard| [ru](http://e-maxx.ru/algo/bishops_arrangement) [en](https://e-maxx-eng.appspot.com/combinatorics/bishops-on-chessboard.html) | :heavy_check_mark: |
 | Balanced bracket sequences | [ru](http://e-maxx.ru/algo/bracket_sequences) [en](https://e-maxx-eng.appspot.com/combinatorics/bracket_sequences.html) | :heavy_check_mark: |
 | Counting labeled graphs | [ru](http://e-maxx.ru/algo/counting_connected_graphs) [en](https://e-maxx-eng.appspot.com/combinatorics/counting_labeled_graphs.html) | :heavy_check_mark: |
-| Generating combinations of N elements| [ru](http://e-maxx.ru/algo/generating_combinations) | :heavy_multiplication_x: |
+| Generating combinations of N elements| [ru](http://e-maxx.ru/algo/generating_combinations) | (:heavy_check_mark:) |
 | Burnside's lemma / Pólya enumeration theorem | [ru](http://e-maxx.ru/algo/burnside_polya) [en](https://e-maxx-eng.appspot.com/combinatorics/burnside.html) | :heavy_check_mark: |
 | Stars and bars theorem | [en](https://e-maxx-eng.appspot.com/combinatorics/stars_and_bars.html) | :new: |
 | **Game Theory** | | 1/2 |
