@@ -1,4 +1,4 @@
-# Translation Progress (99 / 145 + 7)
+# Translation Progress (100 / 145 + 7)
 
 | Article | Links ru/en | Progress |
 | :------ | :---------: | :------: |
@@ -57,7 +57,7 @@
 | Gauss & Determinant | [ru](http://e-maxx.ru/algo/determinant_gauss) [en](http://e-maxx-eng.appspot.com/linear_algebra/determinant-gauss.html) | :heavy_check_mark: |
 | Kraut & Determinant | [en](http://e-maxx-eng.appspot.com/linear_algebra/determinant-kraut.html) | :new: |
 | Finding rank of a matrix in O (N^3)| [ru](http://e-maxx.ru/algo/matrix_rank) | :heavy_multiplication_x: |
-| **Combinatorics** | | 8/9 + 1|
+| **Combinatorics** | | 9/9 + 1|
 | The Inclusion-Exclusion Principle | [ru](http://e-maxx.ru/algo/inclusion_exclusion_principle) [en](http://e-maxx-eng.appspot.com/combinatorics/inclusion-exclusion.html) | :heavy_check_mark: |
 | Binomial Coefficients | [ru](http://e-maxx.ru/algo/binomial_coeff) [en](http://e-maxx-eng.appspot.com/combinatorics/binomial-coefficients.html) | :heavy_check_mark: |
 | Catalan Numbers | [ru](http://e-maxx.ru/algo/catalan_numbers) [en](http://e-maxx-eng.appspot.com/combinatorics/catalan-numbers.html) | :heavy_check_mark: |
@@ -65,7 +65,7 @@
 | The placement of bishops on the chessboard| [ru](http://e-maxx.ru/algo/bishops_arrangement) [en](https://e-maxx-eng.appspot.com/combinatorics/bishops-on-chessboard.html) | :heavy_check_mark: |
 | Balanced bracket sequences | [ru](http://e-maxx.ru/algo/bracket_sequences) [en](https://e-maxx-eng.appspot.com/combinatorics/bracket_sequences.html) | :heavy_check_mark: |
 | Counting labeled graphs | [ru](http://e-maxx.ru/algo/counting_connected_graphs) [en](https://e-maxx-eng.appspot.com/combinatorics/counting_labeled_graphs.html) | :heavy_check_mark: |
-| Generating combinations of N elements| [ru](http://e-maxx.ru/algo/generating_combinations) | (:heavy_check_mark:) |
+| Generating all K-combinations | [ru](http://e-maxx.ru/algo/generating_combinations) [en](https://e-maxx-eng.appspot.com/combinatorics/generating_combinations.html) | :heavy_check_mark: |
 | Burnside's lemma / Pólya enumeration theorem | [ru](http://e-maxx.ru/algo/burnside_polya) [en](https://e-maxx-eng.appspot.com/combinatorics/burnside.html) | :heavy_check_mark: |
 | Stars and bars theorem | [en](https://e-maxx-eng.appspot.com/combinatorics/stars_and_bars.html) | :new: |
 | **Game Theory** | | 1/2 |
