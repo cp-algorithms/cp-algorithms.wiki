@@ -1,8 +1,8 @@
-# Translation Progress (100 / 145 + 7)
+# Translation Progress (101 / 145 + 7)
 
 | Article | Links ru/en | Progress |
 | :------ | :---------: | :------: |
-| **Algebra** | | 19/23 |
+| **Algebra** | | 20/23 |
 | Euler's Totient Function | [ru](http://e-maxx.ru/algo/euler_function) [en](http://e-maxx-eng.appspot.com/algebra/phi-function.html) | :heavy_check_mark: |
 | Euclidean algorithm for finding the GCD (greatest common divisor) | [ru](http://e-maxx.ru/algo/euclid_algorithm) [en](http://e-maxx-eng.appspot.com/algebra/euclid-algorithm.html) | :heavy_check_mark: |
 | Sieve of Eratosthenes | [ru](http://e-maxx.ru/algo/eratosthenes_sieve) [en](http://e-maxx-eng.appspot.com/algebra/sieve-of-eratosthenes.html) | :heavy_check_mark: |
@@ -10,7 +10,7 @@
 | Binary Exponentiation | [ru](http://e-maxx.ru/algo/binary_pow) [en](http://e-maxx-eng.appspot.com/algebra/binary-exp.html) | :heavy_check_mark: |
 | Balanced Ternary | [ru](http://e-maxx.ru/algo/balanced_ternary) [en](http://e-maxx-eng.appspot.com/algebra/balanced-ternary.html) | :heavy_check_mark: |
 | Linear Diophantine Equations | [ru](http://e-maxx.ru/algo/diofant_2_equation) [en](http://e-maxx-eng.appspot.com/algebra/linear-diophantine-equation.html) | :heavy_check_mark: |
-| Modular linear equation of the first order | [ru](http://e-maxx.ru/algo/diofant_1_equation) | (:heavy_check_mark:) |
+| Linear Congruence Equation | [ru](http://e-maxx.ru/algo/diofant_1_equation) [en](https://e-maxx-eng.appspot.com/algebra/linear_congruence_equation.html) | :heavy_check_mark: |
 | Modular Inverse | [ru](http://e-maxx.ru/algo/reverse_element) [en](http://e-maxx-eng.appspot.com/algebra/module-inverse.html) | :heavy_check_mark: |
 | Chinese Remainder Theorem | [ru](http://e-maxx.ru/algo/chinese_theorem) [en](http://e-maxx-eng.appspot.com/algebra/chinese-remainder-theorem.html) | :heavy_check_mark: |
 | Primitive Root | [ru](http://e-maxx.ru/algo/primitive_root) [en](http://e-maxx-eng.appspot.com/algebra/primitive-root.html) | :heavy_check_mark: |
