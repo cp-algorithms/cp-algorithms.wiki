@@ -1,4 +1,4 @@
-# Translation Progress (101 / 145 + 7)
+# Translation Progress (102 / 145 + 7)
 
 | Article | Links ru/en | Progress |
 | :------ | :---------: | :------: |
@@ -76,7 +76,7 @@
 | Binary Search |  | :heavy_multiplication_x: |
 | Ternary Search | [ru](http://e-maxx.ru/algo/ternary_search) [en](http://e-maxx-eng.appspot.com/num_methods/ternary_search.html) | :heavy_check_mark: |
 | Newton's method for finding roots | [ru](http://e-maxx.ru/algo/roots_newton) [en](http://e-maxx-eng.appspot.com/num_methods/roots_newton.html) | :heavy_check_mark: |
-| **Geometry** | | 7/23 + 3 |
+| **Geometry** | | 8/23 + 3 |
 | Basic Geometry | [en](https://e-maxx-eng.appspot.com/geometry/basic-geometry.html) | :new: |
 | Length of the union of intervals on a line in O(N log N) | [ru](http://e-maxx.ru/algo/length_of_segments_union) [en](http://e-maxx-eng.appspot.com/geometry/length-of-segments-union.html) | :heavy_check_mark: |
 | Oriented area of a triangle and predicate "clockwise" | [ru](http://e-maxx.ru/algo/oriented_area) [en](http://e-maxx-eng.appspot.com/geometry/oriented-triangle-area.html) | :heavy_check_mark: |
@@ -91,7 +91,7 @@
 | Area of simple polygon | [ru](http://e-maxx.ru/algo/polygon_area) [en](http://e-maxx-eng.appspot.com/geometry/area-of-simple-polygon.html) | :heavy_check_mark: |
 | The task of covering segments by points| [ru](http://e-maxx.ru/algo/covering_segments) | :heavy_multiplication_x: |
 | The centers of gravity of polygons and polyhedra  | [ru](http://e-maxx.ru/algo/gravity_center) | :heavy_multiplication_x: |
-| The construction of the convex hull algorithm Graham-Andrew O (N log N)| [ru](http://e-maxx.ru/algo/convex_hull_graham) | :heavy_multiplication_x: |
+| Convex Hull construction using Graham's Scan | [ru](http://e-maxx.ru/algo/convex_hull_graham) [en](https://e-maxx-eng.appspot.com/geometry/grahams-scan-convex-hull.html) | :heavy_check_mark: |
 | Finding the area of the Union of triangles. The method of vertical decomposition| [ru](http://e-maxx.ru/algo/triangles_union) | :heavy_multiplication_x: |
 | Check points belong to the convex polygon in O (log N)| [ru](http://e-maxx.ru/algo/pt_in_polygon) | :heavy_multiplication_x: |
 | Finding the inscribed circle in the convex polygon using ternary search in O (N logTwo C)| [ru](http://e-maxx.ru/algo/inscribed_circle_ternary) | :heavy_multiplication_x: |
