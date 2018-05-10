@@ -137,7 +137,7 @@
 | Maximum Flow - Push-relabel method | [ru](http://e-maxx.ru/algo/preflow_push) [en](https://e-maxx-eng.appspot.com/graph/push-relabel.html) | :heavy_check_mark: |
 | Maximum flow - Push-relabel method improved | [ru](http://e-maxx.ru/algo/preflow_push_faster) [en](https://e-maxx-eng.appspot.com/graph/push-relabel-faster.html) | :heavy_check_mark: |
 | Flows with demands | [ru](http://e-maxx.ru/algo/flow_with_limits) [en](https://e-maxx-eng.appspot.com/graph/flow_with_demands.html) | :heavy_check_mark: |
-| Minimum-cost flow | [ru](http://e-maxx.ru/algo/min_cost_flow)(https://e-maxx-eng.appspot.com/graph/min_cost_flow.html) | :heavy_check_mark: |
+| Minimum-cost flow | [ru](http://e-maxx.ru/algo/min_cost_flow) [en](https://e-maxx-eng.appspot.com/graph/min_cost_flow.html) | :heavy_check_mark: |
 | Assignment problem. Solution using min-cost-flow in O (N^5)| [ru](http://e-maxx.ru/algo/assignment_mincostflow) | :heavy_multiplication_x: |
 | Assignment problem. Hungarian algorithm (Kuhn algorithm) in O (N^3) | [ru](http://e-maxx.ru/algo/assignment_hungary) | :heavy_multiplication_x: |
 | Finding the minimum cut algorithm Curtains-Wagner-O(N^3) | [ru](http://e-maxx.ru/algo/stoer_wagner_mincut) | :heavy_multiplication_x: |
