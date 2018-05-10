@@ -1,9 +1,10 @@
-# Translation Progress (102 / 145 + 7)
+# Translation Progress (103 / 145 + 8)
 
 | Article | Links ru/en | Progress |
 | :------ | :---------: | :------: |
-| **Algebra** | | 20/23 |
+| **Algebra** | | 20/23 + 1 |
 | Euler's Totient Function | [ru](http://e-maxx.ru/algo/euler_function) [en](http://e-maxx-eng.appspot.com/algebra/phi-function.html) | :heavy_check_mark: |
+| Number of divisors / sum of divisors | [en](https://e-maxx-eng.appspot.com/algebra/divisors.html) | :new: |
 | Euclidean algorithm for finding the GCD (greatest common divisor) | [ru](http://e-maxx.ru/algo/euclid_algorithm) [en](http://e-maxx-eng.appspot.com/algebra/euclid-algorithm.html) | :heavy_check_mark: |
 | Sieve of Eratosthenes | [ru](http://e-maxx.ru/algo/eratosthenes_sieve) [en](http://e-maxx-eng.appspot.com/algebra/sieve-of-eratosthenes.html) | :heavy_check_mark: |
 | Extended Euclidean Algorithm | [ru](http://e-maxx.ru/algo/extended_euclid_algorithm) [en](http://e-maxx-eng.appspot.com/algebra/extended-euclid-algorithm.html) | :heavy_check_mark: |
@@ -103,7 +104,7 @@
 | Finding common tangents to two circles  | [ru](http://e-maxx.ru/algo/circle_tangents) | :heavy_multiplication_x: |
 | Find the pairs of intersecting line segments sweep out a direct algorithm in O (N log N)  | [ru](http://e-maxx.ru/algo/intersecting_segments) | :heavy_multiplication_x: |
 | Convex hull trick and Li Chao tree | [en](http://e-maxx-eng.appspot.com/geometry/convex_hull_trick.html) | :new: |
-| **Graphs** | | 35/51 |
+| **Graphs** | | 36/51 |
 | Breadth First Search | [ru](http://e-maxx.ru/algo/bfs) [en](http://e-maxx-eng.appspot.com/graph/breadth-first-search.html) | :heavy_check_mark: |
 | Depth First Search | [ru](http://e-maxx.ru/algo/dfs) [en](http://e-maxx-eng.appspot.com/graph/depth-first-search.html) | :heavy_check_mark: |
 | Bipartite Graph Check | [ru](http://e-maxx.ru/algo/bipartite_checking) [en](http://e-maxx-eng.appspot.com/graph/bipartite-check.html) | :heavy_check_mark: |
@@ -136,7 +137,7 @@
 | Maximum Flow - Push-relabel method | [ru](http://e-maxx.ru/algo/preflow_push) [en](https://e-maxx-eng.appspot.com/graph/push-relabel.html) | :heavy_check_mark: |
 | Maximum flow - Push-relabel method improved | [ru](http://e-maxx.ru/algo/preflow_push_faster) [en](https://e-maxx-eng.appspot.com/graph/push-relabel-faster.html) | :heavy_check_mark: |
 | Flows with demands | [ru](http://e-maxx.ru/algo/flow_with_limits) [en](https://e-maxx-eng.appspot.com/graph/flow_with_demands.html) | :heavy_check_mark: |
-| The flow of minimum cost (min-cost-flow). The algorithm increases routes in O (N^3 M)| [ru](http://e-maxx.ru/algo/min_cost_flow) | :heavy_multiplication_x: |
+| Minimum-cost flow | [ru](http://e-maxx.ru/algo/min_cost_flow)(https://e-maxx-eng.appspot.com/graph/min_cost_flow.html) | :heavy_check_mark: |
 | Assignment problem. Solution using min-cost-flow in O (N^5)| [ru](http://e-maxx.ru/algo/assignment_mincostflow) | :heavy_multiplication_x: |
 | Assignment problem. Hungarian algorithm (Kuhn algorithm) in O (N^3) | [ru](http://e-maxx.ru/algo/assignment_hungary) | :heavy_multiplication_x: |
 | Finding the minimum cut algorithm Curtains-Wagner-O(N^3) | [ru](http://e-maxx.ru/algo/stoer_wagner_mincut) | :heavy_multiplication_x: |
