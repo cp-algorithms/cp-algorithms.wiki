@@ -1,4 +1,4 @@
-# Translation Progress (103 / 145 + 8)
+# Translation Progress (104 / 145 + 8)
 
 | Article | Links ru/en | Progress |
 | :------ | :---------: | :------: |
@@ -156,9 +156,9 @@
 | Paint the edges of the tree (data structure) in O (log N)| [ru](http://e-maxx.ru/algo/tree_painting) | :heavy_multiplication_x: |
 | 2-SAT | [ru](http://e-maxx.ru/algo/2_sat) [en](http://e-maxx-eng.appspot.com/graph/2SAT.html) | :heavy_check_mark: |
 | Heavy-light decomposition | [ru](http://e-maxx.ru/algo/heavy_light) | :heavy_multiplication_x: |
-| **Sequences** | | 2/3 |
+| **Sequences** | | 3/3 |
 | RMQ task (Range Minimum Query - the smallest element in an interval) | [ru](http://e-maxx.ru/algo/rmq) [en](http://e-maxx-eng.appspot.com/sequences/rmq.html) | :heavy_check_mark: |
-| Finding the longest increasing subsequence in O (N^2) and O (N log N)  | [ru](http://e-maxx.ru/algo/longest_increasing_subseq_log) | :heavy_multiplication_x: |
+| Longest increasing subsequence | [ru](http://e-maxx.ru/algo/longest_increasing_subseq_log) [en](https://e-maxx-eng.appspot.com/sequences/longest_increasing_subsequence.html) | :heavy_check_mark: |
 | K-th order statistic in O(N) | [ru](http://e-maxx.ru/algo/kth_order_statistics) [en](http://e-maxx-eng.appspot.com/sequences/k-th.html) | :heavy_check_mark: |
 | **Schedules** | | 3/3 |
 | Scheduling jobs on one machine | [ru](http://e-maxx.ru/algo/johnson_problem_1) [en](http://e-maxx-eng.appspot.com/schedules/schedule_one_machine.html) | :heavy_check_mark: |
