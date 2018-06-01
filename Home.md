@@ -4,4 +4,4 @@ This wiki collects some additional infos / plans / tricks of the e-maxx-eng proj
 
 [[Article Conversion into PDF or HTML | Convert-article-locally]] - on your machine rather than web
 
-[[Script to check new article before commit | pre-commit-hook]]
+[[Script to check new article before commit | pre-push-hook]]
