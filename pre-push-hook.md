@@ -1,12 +1,12 @@
-When committing to the project, I made a few errors that should not happen:
+When contributing to the project, I quite frequently made a few errors that should not happen:
 
 * Link to `article.md` pages instead of `article.html`.
 * Forget to add a title.
 
-The following script checks if any of the two errors occurred before each commit, and stop the commit process with an error message. 
-Additionally it also runs all tests and stops if the commit process if a test is not successful.
+The following script checks if any of the two errors occurred before push to the server, and stop the process with an error message if the script didn't finish successfully. 
+Additionally it also runs all tests and stops if the push process if a test is not successful.
 
-Just put the following code in the `e-maxx-eng/.git/hooks/pre-commit` and give it execution permissions:
+Just put the following code in the `e-maxx-eng/.git/hooks/pre-push` and give it execution permissions with `chmod +x e-maxx-eng/.git/hooks/pre-push`.
 
 
     #!/bin/bash
@@ -38,3 +38,4 @@ Just put the following code in the `e-maxx-eng/.git/hooks/pre-commit` and give i
         exit 1
     fi
 
+This script will also run automatically at Travis CI whenever somebody pushes to the project or creates a pull request.
