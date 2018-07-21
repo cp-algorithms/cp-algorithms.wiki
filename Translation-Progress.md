@@ -147,7 +147,7 @@
 | Finding the highest weight vertex-weighted matching in O (N^3)| [ru](http://e-maxx.ru/algo/vertex_weighted_matching) | :heavy_multiplication_x: |
 | Edmonds algorithm finds the maximum matching in arbitrary graphs in O (N^3) | [ru](http://e-maxx.ru/algo/matching_edmonds) | :heavy_multiplication_x: |
 | Coating of oriented paths in the acyclic graph | [ru](http://e-maxx.ru/algo/path_cover) | :heavy_multiplication_x: |
-| Matrix Tattoo. A randomized algorithm for finding maximum matching in an arbitrary graph | [ru](http://e-maxx.ru/algo/tutte_matrix) | :heavy_multiplication_x: |
+| Tutte matrix. A randomized algorithm for finding maximum matching in an arbitrary graph | [ru](http://e-maxx.ru/algo/tutte_matrix) | :heavy_multiplication_x: |
 | Edge connectivity | [ru](http://e-maxx.ru/algo/rib_connectivity) [en](https://e-maxx-eng.appspot.com/graph/edge_vertex_connectivity.html) | :heavy_check_mark: |
 | Vertex connectivity | [ru](http://e-maxx.ru/algo/vertex_connectivity) [en](https://e-maxx-eng.appspot.com/graph/edge_vertex_connectivity.html) | :heavy_check_mark: |
 | Construction of graph with given edge connectivity, vertex connectivity, and minimum degree | [ru](http://e-maxx.ru/algo/connectivity_back_problem) [en](https://e-maxx-eng.appspot.com/graph/edge_vertex_connectivity.html) | :heavy_check_mark: |
