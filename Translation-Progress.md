@@ -1,4 +1,4 @@
-# Translation Progress (104 / 145 + 8)
+# Translation Progress (104.5 / 145 + 8)
 
 | Article | Links ru/en | Progress |
 | :------ | :---------: | :------: |
@@ -40,12 +40,12 @@
 | **Dynamic Programming** | | 1/2 |
 | Dynamic Programming on Broken Profile. Problem "Parquet" | [ru](http://e-maxx.ru/algo/profile_dynamics) [en](http://e-maxx-eng.appspot.com/dynamic_programming/profile-dynamics.html) | :heavy_check_mark: |
 | Finding the largest zero submatrix in O (N M)  | [ru](http://e-maxx.ru/algo/maximum_zero_submatrix) | :heavy_multiplication_x: |
-| **String Processing** | | 11/12 |
+| **String Processing** | | 11.5/12 |
 | String Hashing | [ru](http://e-maxx.ru/algo/string_hashes) [en](http://e-maxx-eng.appspot.com/string/string-hashing.html) | :heavy_check_mark: |
 | Rabin-Karp for String Matching | [ru](http://e-maxx.ru/algo/rabin_karp) [en](http://e-maxx-eng.appspot.com/string/rabin-karp.html) | :heavy_check_mark: |
 | Expression parsing | [ru](http://e-maxx.ru/algo/expressions_parsing) [en](https://e-maxx-eng.appspot.com/string/expression_parsing.html) | :heavy_check_mark: |
 | Suffix Array | [ru](http://e-maxx.ru/algo/suffix_array) [en](http://e-maxx-eng.appspot.com/string/suffix-array.html) | :heavy_check_mark: |
-| Suffix automaton. Construction in O (N) and use  | [ru](http://e-maxx.ru/algo/suffix_automata) | :heavy_multiplication_x: |
+| Suffix Automaton | [ru](http://e-maxx.ru/algo/suffix_automata) [en](https://cp-algorithms.com/string/suffix-automaton.html) | :wavy_dash: |
 | Suffix Tree | [ru](http://e-maxx.ru/algo/ukkonen) [en](http://e-maxx-eng.appspot.com/string/suffix-tree-ukkonen.html) | :heavy_check_mark: |
 | Z-function | [ru](http://e-maxx.ru/algo/z_function) [en](http://e-maxx-eng.appspot.com/string/z-function.html) | :heavy_check_mark: |
 | Prefix function | [ru](http://e-maxx.ru/algo/prefix_function) [en](http://e-maxx-eng.appspot.com/string/prefix-function.html) |  :heavy_check_mark: |
