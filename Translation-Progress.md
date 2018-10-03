@@ -1,4 +1,4 @@
-# Translation Progress (104.5 / 145 + 8)
+# Translation Progress (106.5 / 145 + 8)
 
 | Article | Links ru/en | Progress |
 | :------ | :---------: | :------: |
@@ -37,9 +37,9 @@
 | Sqrt Tree | [en](http://e-maxx-eng.appspot.com/data_structures/sqrt-tree.html) | :new: |
 | Modification of stack / queue for finding the minimum in O(1) | [ru](http://e-maxx.ru/algo/stacks_for_minima) [en](http://e-maxx-eng.appspot.com/data_structures/stack_queue_modification.html) | :heavy_check_mark: |
 | Randomized heap | [ru](http://e-maxx.ru/algo/randomized_heap) [en](https://e-maxx-eng.appspot.com/data_structures/randomized_heap.html) | :heavy_check_mark: |
-| **Dynamic Programming** | | 1/2 |
+| **Dynamic Programming** | | 2/2 |
 | Dynamic Programming on Broken Profile. Problem "Parquet" | [ru](http://e-maxx.ru/algo/profile_dynamics) [en](http://e-maxx-eng.appspot.com/dynamic_programming/profile-dynamics.html) | :heavy_check_mark: |
-| Finding the largest zero submatrix in O (N M)  | [ru](http://e-maxx.ru/algo/maximum_zero_submatrix) | :heavy_multiplication_x: |
+| Finding the largest zero submatrix | [ru](http://e-maxx.ru/algo/maximum_zero_submatrix) [en](https://cp-algorithms.com/dynamic_programming/zero_matrix.html) | :heavy_check_mark: |
 | **String Processing** | | 11.5/12 |
 | String Hashing | [ru](http://e-maxx.ru/algo/string_hashes) [en](http://e-maxx-eng.appspot.com/string/string-hashing.html) | :heavy_check_mark: |
 | Rabin-Karp for String Matching | [ru](http://e-maxx.ru/algo/rabin_karp) [en](http://e-maxx-eng.appspot.com/string/rabin-karp.html) | :heavy_check_mark: |
@@ -53,11 +53,11 @@
 | Lyndon factorization | [ru](http://e-maxx.ru/algo/duval_algorithm) [en](http://e-maxx-eng.appspot.com/string/lyndon_factorization.html) | :heavy_check_mark: |
 | Aho-Corasick algorithm | [ru](http://e-maxx.ru/algo/aho_corasick) [en](https://e-maxx-eng.appspot.com/string/aho_corasick.html) | :heavy_check_mark: |
 | Finding repetitions | [ru](http://e-maxx.ru/algo/string_tandems) [en](https://e-maxx-eng.appspot.com/string/main_lorentz.html) | :heavy_check_mark: |
-| **Linear Algebra** | | 2/3 + 1 |
+| **Linear Algebra** | | 3/3 + 1 |
 | Gauss & System of Linear Equations | [ru](http://e-maxx.ru/algo/linear_systems_gauss) [en](http://e-maxx-eng.appspot.com/linear_algebra/linear-system-gauss.html) | :heavy_check_mark: |
 | Gauss & Determinant | [ru](http://e-maxx.ru/algo/determinant_gauss) [en](http://e-maxx-eng.appspot.com/linear_algebra/determinant-gauss.html) | :heavy_check_mark: |
 | Kraut & Determinant | [en](http://e-maxx-eng.appspot.com/linear_algebra/determinant-kraut.html) | :new: |
-| Finding rank of a matrix in O (N^3)| [ru](http://e-maxx.ru/algo/matrix_rank) | :heavy_multiplication_x: |
+| Finding rank of a matrix in O (N^3)| [ru](http://e-maxx.ru/algo/matrix_rank) [en](https://cp-algorithms.com/linear_algebra/rank-matrix.html) | :heavy_check_mark: |
 | **Combinatorics** | | 9/9 + 1|
 | The Inclusion-Exclusion Principle | [ru](http://e-maxx.ru/algo/inclusion_exclusion_principle) [en](http://e-maxx-eng.appspot.com/combinatorics/inclusion-exclusion.html) | :heavy_check_mark: |
 | Binomial Coefficients | [ru](http://e-maxx.ru/algo/binomial_coeff) [en](http://e-maxx-eng.appspot.com/combinatorics/binomial-coefficients.html) | :heavy_check_mark: |
