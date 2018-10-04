@@ -1,8 +1,8 @@
-# Translation Progress (106.5 / 145 + 8)
+# Translation Progress (108.5 / 145 + 8)
 
 | Article | Links ru/en | Progress |
 | :------ | :---------: | :------: |
-| **Algebra** | | 20/23 + 1 |
+| **Algebra** | | 21/23 + 1 |
 | Euler's Totient Function | [ru](http://e-maxx.ru/algo/euler_function) [en](http://e-maxx-eng.appspot.com/algebra/phi-function.html) | :heavy_check_mark: |
 | Number of divisors / sum of divisors | [en](https://e-maxx-eng.appspot.com/algebra/divisors.html) | :new: |
 | Euclidean algorithm for finding the GCD (greatest common divisor) | [ru](http://e-maxx.ru/algo/euclid_algorithm) [en](http://e-maxx-eng.appspot.com/algebra/euclid-algorithm.html) | :heavy_check_mark: |
@@ -23,7 +23,7 @@
 | Long Arithmetics | [ru](http://e-maxx.ru/algo/big_integer) [en](http://e-maxx-eng.appspot.com/algebra/big-integer.html) | :heavy_check_mark: |
 | Fibonacci Numbers | [ru](http://e-maxx.ru/algo/fibonacci_numbers) [en](http://e-maxx-eng.appspot.com/algebra/fibonacci-numbers.html) | :heavy_check_mark: |
 | Finding Power of Factorial Divisor | [ru](http://e-maxx.ru/algo/factorial_divisors) [en](http://e-maxx-eng.appspot.com/algebra/factorial-divisors.html) | :heavy_check_mark: |
-| The factorial N! modulo P in O (P log N) | [ru](http://e-maxx.ru/algo/modular_factorial) | :heavy_multiplication_x: |
+| The factorial N! modulo P in O (P log N) | [ru](http://e-maxx.ru/algo/modular_factorial) [en](https://cp-algorithms.com/algebra/factorial-modulo.html) | :heavy_check_mark: |
 | BPSW test on the simplicity of numbers in O (log N)| [ru](http://e-maxx.ru/algo/bpsw) | :heavy_multiplication_x: |
 | Efficient algorithms for factorization: Pollard p-1 Pollard p, bent, Pollard Monte Carlo, Farm| [ru](http://e-maxx.ru/algo/factorization) | :heavy_multiplication_x: |
 | Fast Fourier transform | [ru](http://e-maxx.ru/algo/fft_multiply) [en](https://e-maxx-eng.appspot.com/algebra/fft.html) | :heavy_check_mark: |
@@ -77,7 +77,7 @@
 | Binary Search |  | :heavy_multiplication_x: |
 | Ternary Search | [ru](http://e-maxx.ru/algo/ternary_search) [en](http://e-maxx-eng.appspot.com/num_methods/ternary_search.html) | :heavy_check_mark: |
 | Newton's method for finding roots | [ru](http://e-maxx.ru/algo/roots_newton) [en](http://e-maxx-eng.appspot.com/num_methods/roots_newton.html) | :heavy_check_mark: |
-| **Geometry** | | 8/23 + 3 |
+| **Geometry** | | 9/23 + 3 |
 | Basic Geometry | [en](https://e-maxx-eng.appspot.com/geometry/basic-geometry.html) | :new: |
 | Length of the union of intervals on a line in O(N log N) | [ru](http://e-maxx.ru/algo/length_of_segments_union) [en](http://e-maxx-eng.appspot.com/geometry/length-of-segments-union.html) | :heavy_check_mark: |
 | Oriented area of a triangle and predicate "clockwise" | [ru](http://e-maxx.ru/algo/oriented_area) [en](http://e-maxx-eng.appspot.com/geometry/oriented-triangle-area.html) | :heavy_check_mark: |
@@ -94,7 +94,7 @@
 | The centers of gravity of polygons and polyhedra  | [ru](http://e-maxx.ru/algo/gravity_center) | :heavy_multiplication_x: |
 | Convex Hull construction using Graham's Scan | [ru](http://e-maxx.ru/algo/convex_hull_graham) [en](https://e-maxx-eng.appspot.com/geometry/grahams-scan-convex-hull.html) | :heavy_check_mark: |
 | Finding the area of the Union of triangles. The method of vertical decomposition| [ru](http://e-maxx.ru/algo/triangles_union) | :heavy_multiplication_x: |
-| Check points belong to the convex polygon in O (log N)| [ru](http://e-maxx.ru/algo/pt_in_polygon) | :heavy_multiplication_x: |
+| Check points belong to the convex polygon in O (log N)| [ru](http://e-maxx.ru/algo/pt_in_polygon) [en](https://cp-algorithms.com/geometry/point-in-convex-polygon.html) | :heavy_check_mark: |
 | Finding the inscribed circle in the convex polygon using ternary search in O (N logTwo C)| [ru](http://e-maxx.ru/algo/inscribed_circle_ternary) | :heavy_multiplication_x: |
 | Finding the inscribed circle in the convex polygon method of compression of the parties in O (N log N)  | [ru](http://e-maxx.ru/algo/inscribed_circle) | :heavy_multiplication_x: |
 | The Voronoi diagram in the two-dimensional case, properties, application. The simplest algorithm is O(NFour)  | [ru](http://e-maxx.ru/algo/voronoi_diagram_2d_n4) | :heavy_multiplication_x: |
