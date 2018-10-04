@@ -1,4 +1,4 @@
-# Translation Progress (108.5 / 145 + 8)
+# Translation Progress (110.5 / 145 + 9)
 
 | Article | Links ru/en | Progress |
 | :------ | :---------: | :------: |
@@ -37,9 +37,10 @@
 | Sqrt Tree | [en](http://e-maxx-eng.appspot.com/data_structures/sqrt-tree.html) | :new: |
 | Modification of stack / queue for finding the minimum in O(1) | [ru](http://e-maxx.ru/algo/stacks_for_minima) [en](http://e-maxx-eng.appspot.com/data_structures/stack_queue_modification.html) | :heavy_check_mark: |
 | Randomized heap | [ru](http://e-maxx.ru/algo/randomized_heap) [en](https://e-maxx-eng.appspot.com/data_structures/randomized_heap.html) | :heavy_check_mark: |
-| **Dynamic Programming** | | 2/2 |
+| **Dynamic Programming** | | 2/2 + 1|
 | Dynamic Programming on Broken Profile. Problem "Parquet" | [ru](http://e-maxx.ru/algo/profile_dynamics) [en](http://e-maxx-eng.appspot.com/dynamic_programming/profile-dynamics.html) | :heavy_check_mark: |
 | Finding the largest zero submatrix | [ru](http://e-maxx.ru/algo/maximum_zero_submatrix) [en](https://cp-algorithms.com/dynamic_programming/zero_matrix.html) | :heavy_check_mark: |
+| Divide and Conquer DP | [en](https://cp-algorithms.com/dynamic_programming/divide-and-conquer-dp.html) | :new: |
 | **String Processing** | | 11.5/12 |
 | String Hashing | [ru](http://e-maxx.ru/algo/string_hashes) [en](http://e-maxx-eng.appspot.com/string/string-hashing.html) | :heavy_check_mark: |
 | Rabin-Karp for String Matching | [ru](http://e-maxx.ru/algo/rabin_karp) [en](http://e-maxx-eng.appspot.com/string/rabin-karp.html) | :heavy_check_mark: |
@@ -72,19 +73,19 @@
 | **Game Theory** | | 1/2 |
 | Games on arbitrary graphs | [ru](http://e-maxx.ru/algo/games_on_graphs) [en](https://e-maxx-eng.appspot.com/game_theory/games_on_graphs.html) | :heavy_check_mark: |
 | Theory Spraga Grande. Nim  | [ru](http://e-maxx.ru/algo/sprague_grundy) | :heavy_multiplication_x: |
-| **Numerical Methods** | | 2/3 |
-| Integration by Simpson's formula  | [ru](http://e-maxx.ru/algo/simpson_integrating) | :heavy_multiplication_x: |
+| **Numerical Methods** | | 3/3 |
+| Integration by Simpson's formula  | [ru](http://e-maxx.ru/algo/simpson_integrating) [en](https://cp-algorithms.com/num_methods/simpson-integration.html) | :heavy_check_mark: |
 | Binary Search |  | :heavy_multiplication_x: |
 | Ternary Search | [ru](http://e-maxx.ru/algo/ternary_search) [en](http://e-maxx-eng.appspot.com/num_methods/ternary_search.html) | :heavy_check_mark: |
 | Newton's method for finding roots | [ru](http://e-maxx.ru/algo/roots_newton) [en](http://e-maxx-eng.appspot.com/num_methods/roots_newton.html) | :heavy_check_mark: |
-| **Geometry** | | 9/23 + 3 |
+| **Geometry** | | 10/23 + 3 |
 | Basic Geometry | [en](https://e-maxx-eng.appspot.com/geometry/basic-geometry.html) | :new: |
 | Length of the union of intervals on a line in O(N log N) | [ru](http://e-maxx.ru/algo/length_of_segments_union) [en](http://e-maxx-eng.appspot.com/geometry/length-of-segments-union.html) | :heavy_check_mark: |
 | Oriented area of a triangle and predicate "clockwise" | [ru](http://e-maxx.ru/algo/oriented_area) [en](http://e-maxx-eng.appspot.com/geometry/oriented-triangle-area.html) | :heavy_check_mark: |
 | Test two segments for intersection  | [ru](http://e-maxx.ru/algo/segments_intersection_checking) | :heavy_multiplication_x: |
 | Finding the equation of the straight line to cut  | [ru](http://e-maxx.ru/algo/segment_to_line) | :heavy_multiplication_x: |
 | Intersection Point of Lines | [ru](http://e-maxx.ru/algo/lines_intersection) [en](http://e-maxx-eng.appspot.com/geometry/lines-intersection.html) | :heavy_check_mark: |
-| Finding intersection point of two segments  | [ru](http://e-maxx.ru/algo/segments_intersection) | :heavy_multiplication_x: |
+| Finding Intersection point of Two Segments  | [ru](http://e-maxx.ru/algo/segments_intersection) [en](https://cp-algorithms.com/geometry/segments-intersection.html) | :heavy_check_mark: |
 | Circle-Line Intersection | [ru](http://e-maxx.ru/algo/circle_line_intersection) [en](http://e-maxx-eng.appspot.com/geometry/circle-line-intersection.html) | :heavy_check_mark: |
 | Circle-Circle Intersection | [ru](http://e-maxx.ru/algo/circles_intersection) [en](http://e-maxx-eng.appspot.com/geometry/circle-circle-intersection.html) | :heavy_check_mark: |
 | Pick's Theorem - area of lattice polygons | [ru](http://e-maxx.ru/algo/pick_grid_theorem) [en](http://e-maxx-eng.appspot.com/geometry/picks-theorem.html) | :heavy_check_mark: |
