@@ -1,4 +1,4 @@
-# Translation Progress (111.5 / 145 + 10)
+# Translation Progress (114.5 / 145 + 10)
 
 | Article | Links ru/en | Progress |
 | :------ | :---------: | :------: |
@@ -78,11 +78,11 @@
 | Binary Search |  | :heavy_multiplication_x: |
 | Ternary Search | [ru](http://e-maxx.ru/algo/ternary_search) [en](http://e-maxx-eng.appspot.com/num_methods/ternary_search.html) | :heavy_check_mark: |
 | Newton's method for finding roots | [ru](http://e-maxx.ru/algo/roots_newton) [en](http://e-maxx-eng.appspot.com/num_methods/roots_newton.html) | :heavy_check_mark: |
-| **Geometry** | | 10/23 + 4 |
+| **Geometry** | | 12/23 + 4 |
 | Basic Geometry | [en](https://e-maxx-eng.appspot.com/geometry/basic-geometry.html) | :new: |
 | Length of the union of intervals on a line in O(N log N) | [ru](http://e-maxx.ru/algo/length_of_segments_union) [en](http://e-maxx-eng.appspot.com/geometry/length-of-segments-union.html) | :heavy_check_mark: |
 | Oriented area of a triangle and predicate "clockwise" | [ru](http://e-maxx.ru/algo/oriented_area) [en](http://e-maxx-eng.appspot.com/geometry/oriented-triangle-area.html) | :heavy_check_mark: |
-| Test two segments for intersection  | [ru](http://e-maxx.ru/algo/segments_intersection_checking) | :heavy_multiplication_x: |
+| Check if two segments intersect  | [ru](http://e-maxx.ru/algo/segments_intersection_checking) [en](https://cp-algorithms.com/geometry/check-segments-intersection.html) | :heavy_check_mark: |
 | Finding the equation of the straight line to cut  | [ru](http://e-maxx.ru/algo/segment_to_line) | :heavy_multiplication_x: |
 | Intersection Point of Lines | [ru](http://e-maxx.ru/algo/lines_intersection) [en](http://e-maxx-eng.appspot.com/geometry/lines-intersection.html) | :heavy_check_mark: |
 | Finding Intersection point of Two Segments  | [ru](http://e-maxx.ru/algo/segments_intersection) [en](https://cp-algorithms.com/geometry/segments-intersection.html) | :heavy_check_mark: |
@@ -100,13 +100,13 @@
 | Finding the inscribed circle in the convex polygon method of compression of the parties in O (N log N)  | [ru](http://e-maxx.ru/algo/inscribed_circle) | :heavy_multiplication_x: |
 | The Voronoi diagram in the two-dimensional case, properties, application. The simplest algorithm is O(NFour)  | [ru](http://e-maxx.ru/algo/voronoi_diagram_2d_n4) | :heavy_multiplication_x: |
 | Finding all faces, the outer face of a planar graph in O (N log N)  | [ru](http://e-maxx.ru/algo/facets) | :heavy_multiplication_x: |
-| Finding the pair of closest points algorithm divide-and-conquer O (N log N)  | [ru](http://e-maxx.ru/algo/nearest_points) | :heavy_multiplication_x: |
+| Finding the nearest pair of points  | [ru](http://e-maxx.ru/algo/nearest_points) [en](https://cp-algorithms.com/geometry/nearest_points.html) | :heavy_check_mark: |
 | Transforming the geometry of inversion  | [ru](http://e-maxx.ru/algo/geometric_inversion) | :heavy_multiplication_x: |
 | Finding common tangents to two circles  | [ru](http://e-maxx.ru/algo/circle_tangents) | :heavy_multiplication_x: |
 | Find the pairs of intersecting line segments sweep out a direct algorithm in O (N log N)  | [ru](http://e-maxx.ru/algo/intersecting_segments) | :heavy_multiplication_x: |
 | Convex hull trick and Li Chao tree | [en](http://e-maxx-eng.appspot.com/geometry/convex_hull_trick.html) | :new: |
 | Point location in O(log n) | [en](https://cp-algorithms.com/geometry/point-location.html) | :new: |
-| **Graphs** | | 36/51 |
+| **Graphs** | | 37/51 |
 | Breadth First Search | [ru](http://e-maxx.ru/algo/bfs) [en](http://e-maxx-eng.appspot.com/graph/breadth-first-search.html) | :heavy_check_mark: |
 | Depth First Search | [ru](http://e-maxx.ru/algo/dfs) [en](http://e-maxx-eng.appspot.com/graph/depth-first-search.html) | :heavy_check_mark: |
 | Bipartite Graph Check | [ru](http://e-maxx.ru/algo/bipartite_checking) [en](http://e-maxx-eng.appspot.com/graph/bipartite-check.html) | :heavy_check_mark: |
@@ -140,7 +140,7 @@
 | Maximum flow - Push-relabel method improved | [ru](http://e-maxx.ru/algo/preflow_push_faster) [en](https://e-maxx-eng.appspot.com/graph/push-relabel-faster.html) | :heavy_check_mark: |
 | Flows with demands | [ru](http://e-maxx.ru/algo/flow_with_limits) [en](https://e-maxx-eng.appspot.com/graph/flow_with_demands.html) | :heavy_check_mark: |
 | Minimum-cost flow | [ru](http://e-maxx.ru/algo/min_cost_flow) [en](https://e-maxx-eng.appspot.com/graph/min_cost_flow.html) | :heavy_check_mark: |
-| Assignment problem. Solution using min-cost-flow in O (N^5)| [ru](http://e-maxx.ru/algo/assignment_mincostflow) | :heavy_multiplication_x: |
+| Assignment problem. Solution using min-cost-flow in O (N^5)| [ru](http://e-maxx.ru/algo/assignment_mincostflow) [en](https://cp-algorithms.com/graph/Assignment-problem-min-flow.html) | :heavy_check_mark: |
 | Assignment problem. Hungarian algorithm (Kuhn algorithm) in O (N^3) | [ru](http://e-maxx.ru/algo/assignment_hungary) | :heavy_multiplication_x: |
 | Finding the minimum cut algorithm Curtains-Wagner-O(N^3) | [ru](http://e-maxx.ru/algo/stoer_wagner_mincut) | :heavy_multiplication_x: |
 | The flow of minimum cost, minimum cost circulation. The algorithm for removing cycles of negative weight | [ru](http://e-maxx.ru/algo/min_cost_flow_negative_cycles) | :heavy_multiplication_x: |
