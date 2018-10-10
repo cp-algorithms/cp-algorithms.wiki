@@ -1,4 +1,4 @@
-# Translation Progress (117.5 / 145 + 10)
+# Translation Progress (118.5 / 145 + 10)
 
 | Article | Links ru/en | Progress |
 | :------ | :---------: | :------: |
@@ -106,7 +106,7 @@
 | Search for a pair of intersecting segments  | [ru](http://e-maxx.ru/algo/intersecting_segments) [en](https://cp-algorithms.com/geometry/intersecting_segments.html) | :heavy_check_mark: |
 | Convex hull trick and Li Chao tree | [en](http://e-maxx-eng.appspot.com/geometry/convex_hull_trick.html) | :new: |
 | Point location in O(log n) | [en](https://cp-algorithms.com/geometry/point-location.html) | :new: |
-| **Graphs** | | 38/51 |
+| **Graphs** | | 39/51 |
 | Breadth First Search | [ru](http://e-maxx.ru/algo/bfs) [en](http://e-maxx-eng.appspot.com/graph/breadth-first-search.html) | :heavy_check_mark: |
 | Depth First Search | [ru](http://e-maxx.ru/algo/dfs) [en](http://e-maxx-eng.appspot.com/graph/depth-first-search.html) | :heavy_check_mark: |
 | Bipartite Graph Check | [ru](http://e-maxx.ru/algo/bipartite_checking) [en](http://e-maxx-eng.appspot.com/graph/bipartite-check.html) | :heavy_check_mark: |
@@ -157,7 +157,7 @@
 | Inverse MST (inverse-MST - inverse of the minimum core) in O (N M^2)| [ru](http://e-maxx.ru/algo/inverse_mst) | :heavy_multiplication_x: |
 | Paint the edges of the tree (data structure) in O (log N)| [ru](http://e-maxx.ru/algo/tree_painting) | :heavy_multiplication_x: |
 | 2-SAT | [ru](http://e-maxx.ru/algo/2_sat) [en](http://e-maxx-eng.appspot.com/graph/2SAT.html) | :heavy_check_mark: |
-| Heavy-light decomposition | [ru](http://e-maxx.ru/algo/heavy_light) | :heavy_multiplication_x: |
+| Heavy-light decomposition | [ru](http://e-maxx.ru/algo/heavy_light) [en](https://cp-algorithms.com/graph/hld.html) | :heavy_check_mark: |
 | **Sequences** | | 3/3 |
 | RMQ task (Range Minimum Query - the smallest element in an interval) | [ru](http://e-maxx.ru/algo/rmq) [en](http://e-maxx-eng.appspot.com/sequences/rmq.html) | :heavy_check_mark: |
 | Longest increasing subsequence | [ru](http://e-maxx.ru/algo/longest_increasing_subseq_log) [en](https://e-maxx-eng.appspot.com/sequences/longest_increasing_subsequence.html) | :heavy_check_mark: |
