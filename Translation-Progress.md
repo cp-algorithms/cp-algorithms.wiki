@@ -1,4 +1,4 @@
-# Translation Progress (114.5 / 145 + 10)
+# Translation Progress (117.5 / 145 + 10)
 
 | Article | Links ru/en | Progress |
 | :------ | :---------: | :------: |
@@ -78,7 +78,7 @@
 | Binary Search |  | :heavy_multiplication_x: |
 | Ternary Search | [ru](http://e-maxx.ru/algo/ternary_search) [en](http://e-maxx-eng.appspot.com/num_methods/ternary_search.html) | :heavy_check_mark: |
 | Newton's method for finding roots | [ru](http://e-maxx.ru/algo/roots_newton) [en](http://e-maxx-eng.appspot.com/num_methods/roots_newton.html) | :heavy_check_mark: |
-| **Geometry** | | 12/23 + 4 |
+| **Geometry** | | 13/23 + 4 |
 | Basic Geometry | [en](https://e-maxx-eng.appspot.com/geometry/basic-geometry.html) | :new: |
 | Length of the union of intervals on a line in O(N log N) | [ru](http://e-maxx.ru/algo/length_of_segments_union) [en](http://e-maxx-eng.appspot.com/geometry/length-of-segments-union.html) | :heavy_check_mark: |
 | Oriented area of a triangle and predicate "clockwise" | [ru](http://e-maxx.ru/algo/oriented_area) [en](http://e-maxx-eng.appspot.com/geometry/oriented-triangle-area.html) | :heavy_check_mark: |
@@ -103,10 +103,10 @@
 | Finding the nearest pair of points  | [ru](http://e-maxx.ru/algo/nearest_points) [en](https://cp-algorithms.com/geometry/nearest_points.html) | :heavy_check_mark: |
 | Transforming the geometry of inversion  | [ru](http://e-maxx.ru/algo/geometric_inversion) | :heavy_multiplication_x: |
 | Finding common tangents to two circles  | [ru](http://e-maxx.ru/algo/circle_tangents) | :heavy_multiplication_x: |
-| Find the pairs of intersecting line segments sweep out a direct algorithm in O (N log N)  | [ru](http://e-maxx.ru/algo/intersecting_segments) | :heavy_multiplication_x: |
+| Search for a pair of intersecting segments  | [ru](http://e-maxx.ru/algo/intersecting_segments) [en](https://cp-algorithms.com/geometry/intersecting_segments.html) | :heavy_check_mark: |
 | Convex hull trick and Li Chao tree | [en](http://e-maxx-eng.appspot.com/geometry/convex_hull_trick.html) | :new: |
 | Point location in O(log n) | [en](https://cp-algorithms.com/geometry/point-location.html) | :new: |
-| **Graphs** | | 37/51 |
+| **Graphs** | | 38/51 |
 | Breadth First Search | [ru](http://e-maxx.ru/algo/bfs) [en](http://e-maxx-eng.appspot.com/graph/breadth-first-search.html) | :heavy_check_mark: |
 | Depth First Search | [ru](http://e-maxx.ru/algo/dfs) [en](http://e-maxx-eng.appspot.com/graph/depth-first-search.html) | :heavy_check_mark: |
 | Bipartite Graph Check | [ru](http://e-maxx.ru/algo/bipartite_checking) [en](http://e-maxx-eng.appspot.com/graph/bipartite-check.html) | :heavy_check_mark: |
@@ -144,7 +144,7 @@
 | Assignment problem. Hungarian algorithm (Kuhn algorithm) in O (N^3) | [ru](http://e-maxx.ru/algo/assignment_hungary) | :heavy_multiplication_x: |
 | Finding the minimum cut algorithm Curtains-Wagner-O(N^3) | [ru](http://e-maxx.ru/algo/stoer_wagner_mincut) | :heavy_multiplication_x: |
 | The flow of minimum cost, minimum cost circulation. The algorithm for removing cycles of negative weight | [ru](http://e-maxx.ru/algo/min_cost_flow_negative_cycles) | :heavy_multiplication_x: |
-| Algorithm Dinica finding a maximum flow | [ru](http://e-maxx.ru/algo/dinic) | :heavy_multiplication_x: |
+| Maximum flow - Dinic's algorithm | [ru](http://e-maxx.ru/algo/dinic) [en](https://cp-algorithms.com/graph/dinic.html) | :heavy_check_mark: |
 | The Kuhn algorithm of finding a maximum matching in O (N M) | [ru](http://e-maxx.ru/algo/kuhn_matching) | :heavy_multiplication_x: |
 | Finding the highest weight vertex-weighted matching in O (N^3)| [ru](http://e-maxx.ru/algo/vertex_weighted_matching) | :heavy_multiplication_x: |
 | Edmonds algorithm finds the maximum matching in arbitrary graphs in O (N^3) | [ru](http://e-maxx.ru/algo/matching_edmonds) | :heavy_multiplication_x: |
@@ -166,8 +166,8 @@
 | Scheduling jobs on one machine | [ru](http://e-maxx.ru/algo/johnson_problem_1) [en](http://e-maxx-eng.appspot.com/schedules/schedule_one_machine.html) | :heavy_check_mark: |
 | Scheduling jobs on two machines | [ru](http://e-maxx.ru/algo/johnson_problem_2) [en](http://e-maxx-eng.appspot.com/schedules/schedule_two_machines.html) | :heavy_check_mark: |
 | The Optimal Schedule Of Jobs Given Their Deadlines And Durations | [ru](http://e-maxx.ru/algo/schedule_with_completion_duration) [en](http://e-maxx-eng.appspot.com/schedules/schedule-with-completion-duration.html) | :heavy_check_mark: |
-| **Miscellaneous** | | 2/4 |
+| **Miscellaneous** | | 3/4 |
 | Joseph's Problem  | [ru](http://e-maxx.ru/algo/joseph_problem) [en](https://cp-algorithms.com/others/josephus_problem.html) | :heavy_check_mark: |
 | 15 Puzzle Game: Existence Of The Solution | [ru](http://e-maxx.ru/algo/15_puzzle) [en](http://e-maxx-eng.appspot.com/others/15-puzzle.html) | :heavy_check_mark: |
 | The Tree Stern-Brocot. A Number Farea  | [ru](http://e-maxx.ru/algo/stern_brocot_farey) | :heavy_multiplication_x: |
-| Search the required subsegment of the array with the maximum/minimum sum in O(N)  | [ru](http://e-maxx.ru/algo/maximum_average_segment) | :heavy_multiplication_x: |
+| Search the subsegment with the maximum/minimum sum  | [ru](http://e-maxx.ru/algo/maximum_average_segment) [en](https://cp-algorithms.com/others/maximum_average_segment.html) | :heavy_check_mark: |
