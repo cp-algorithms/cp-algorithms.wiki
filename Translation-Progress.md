@@ -1,4 +1,4 @@
-# Translation Progress (118.5 / 145 + 10)
+# Translation Progress (122.5 / 145 + 12)
 
 | Article | Links ru/en | Progress |
 | :------ | :---------: | :------: |
@@ -27,7 +27,7 @@
 | BPSW test on the simplicity of numbers in O (log N)| [ru](http://e-maxx.ru/algo/bpsw) | :heavy_multiplication_x: |
 | Efficient algorithms for factorization: Pollard p-1 Pollard p, bent, Pollard Monte Carlo, Farm| [ru](http://e-maxx.ru/algo/factorization) | :heavy_multiplication_x: |
 | Fast Fourier transform | [ru](http://e-maxx.ru/algo/fft_multiply) [en](https://e-maxx-eng.appspot.com/algebra/fft.html) | :heavy_check_mark: |
-| **Data Structures** | | 7/7 + 2 |
+| **Data Structures** | | 7/7 + 3 |
 | Disjoint Set Union | [ru](http://e-maxx.ru/algo/dsu) [en](http://e-maxx-eng.appspot.com/data_structures/disjoint_set_union.html) | :heavy_check_mark: |
 | Fenwick Tree | [ru](http://e-maxx.ru/algo/fenwick_tree) [en](http://e-maxx-eng.appspot.com/data_structures/fenwick.html) | :heavy_check_mark: |
 | Sparse Table | [en](http://e-maxx-eng.appspot.com/data_structures/sparse-table.html) | :new: |
@@ -37,6 +37,7 @@
 | Sqrt Tree | [en](http://e-maxx-eng.appspot.com/data_structures/sqrt-tree.html) | :new: |
 | Modification of stack / queue for finding the minimum in O(1) | [ru](http://e-maxx.ru/algo/stacks_for_minima) [en](http://e-maxx-eng.appspot.com/data_structures/stack_queue_modification.html) | :heavy_check_mark: |
 | Randomized heap | [ru](http://e-maxx.ru/algo/randomized_heap) [en](https://e-maxx-eng.appspot.com/data_structures/randomized_heap.html) | :heavy_check_mark: |
+| Delete from data structure | [en](https://cp-algorithms.com/data_structures/deleting_in_log_n.html) | :new: |
 | **Dynamic Programming** | | 2/2 + 1|
 | Dynamic Programming on Broken Profile. Problem "Parquet" | [ru](http://e-maxx.ru/algo/profile_dynamics) [en](http://e-maxx-eng.appspot.com/dynamic_programming/profile-dynamics.html) | :heavy_check_mark: |
 | Finding the largest zero submatrix | [ru](http://e-maxx.ru/algo/maximum_zero_submatrix) [en](https://cp-algorithms.com/dynamic_programming/zero_matrix.html) | :heavy_check_mark: |
@@ -78,7 +79,7 @@
 | Binary Search |  | :heavy_multiplication_x: |
 | Ternary Search | [ru](http://e-maxx.ru/algo/ternary_search) [en](http://e-maxx-eng.appspot.com/num_methods/ternary_search.html) | :heavy_check_mark: |
 | Newton's method for finding roots | [ru](http://e-maxx.ru/algo/roots_newton) [en](http://e-maxx-eng.appspot.com/num_methods/roots_newton.html) | :heavy_check_mark: |
-| **Geometry** | | 13/23 + 4 |
+| **Geometry** | | 14/23 + 4 |
 | Basic Geometry | [en](https://e-maxx-eng.appspot.com/geometry/basic-geometry.html) | :new: |
 | Length of the union of intervals on a line in O(N log N) | [ru](http://e-maxx.ru/algo/length_of_segments_union) [en](http://e-maxx-eng.appspot.com/geometry/length-of-segments-union.html) | :heavy_check_mark: |
 | Oriented area of a triangle and predicate "clockwise" | [ru](http://e-maxx.ru/algo/oriented_area) [en](http://e-maxx-eng.appspot.com/geometry/oriented-triangle-area.html) | :heavy_check_mark: |
@@ -98,7 +99,7 @@
 | Check points belong to the convex polygon in O (log N)| [ru](http://e-maxx.ru/algo/pt_in_polygon) [en](https://cp-algorithms.com/geometry/point-in-convex-polygon.html) | :heavy_check_mark: |
 | Finding the inscribed circle in the convex polygon using ternary search in O (N logTwo C)| [ru](http://e-maxx.ru/algo/inscribed_circle_ternary) | :heavy_multiplication_x: |
 | Finding the inscribed circle in the convex polygon method of compression of the parties in O (N log N)  | [ru](http://e-maxx.ru/algo/inscribed_circle) | :heavy_multiplication_x: |
-| The Voronoi diagram in the two-dimensional case, properties, application. The simplest algorithm is O(NFour)  | [ru](http://e-maxx.ru/algo/voronoi_diagram_2d_n4) | :heavy_multiplication_x: |
+| Delaunay triangulation and Voronoi diagram | [ru](http://e-maxx.ru/algo/voronoi_diagram_2d_n4) [en](https://cp-algorithms.com/geometry/delaunay.html) | :heavy_check_mark: |
 | Finding all faces, the outer face of a planar graph in O (N log N)  | [ru](http://e-maxx.ru/algo/facets) | :heavy_multiplication_x: |
 | Finding the nearest pair of points  | [ru](http://e-maxx.ru/algo/nearest_points) [en](https://cp-algorithms.com/geometry/nearest_points.html) | :heavy_check_mark: |
 | Transforming the geometry of inversion  | [ru](http://e-maxx.ru/algo/geometric_inversion) | :heavy_multiplication_x: |
@@ -106,7 +107,7 @@
 | Search for a pair of intersecting segments  | [ru](http://e-maxx.ru/algo/intersecting_segments) [en](https://cp-algorithms.com/geometry/intersecting_segments.html) | :heavy_check_mark: |
 | Convex hull trick and Li Chao tree | [en](http://e-maxx-eng.appspot.com/geometry/convex_hull_trick.html) | :new: |
 | Point location in O(log n) | [en](https://cp-algorithms.com/geometry/point-location.html) | :new: |
-| **Graphs** | | 39/51 |
+| **Graphs** | | 41/51 + 1 |
 | Breadth First Search | [ru](http://e-maxx.ru/algo/bfs) [en](http://e-maxx-eng.appspot.com/graph/breadth-first-search.html) | :heavy_check_mark: |
 | Depth First Search | [ru](http://e-maxx.ru/algo/dfs) [en](http://e-maxx-eng.appspot.com/graph/depth-first-search.html) | :heavy_check_mark: |
 | Bipartite Graph Check | [ru](http://e-maxx.ru/algo/bipartite_checking) [en](http://e-maxx-eng.appspot.com/graph/bipartite-check.html) | :heavy_check_mark: |
@@ -133,7 +134,7 @@
 | Minimum Spanning Tree - Kruskal | [ru](http://e-maxx.ru/algo/mst_kruskal) [en](http://e-maxx-eng.appspot.com/graph/mst_kruskal.html) | :heavy_check_mark: |
 | Minimum Spanning Tree - Kruskal with Disjoint Set Union | [ru](http://e-maxx.ru/algo/mst_kruskal_with_dsu) [en](http://e-maxx-eng.appspot.com/graph/mst_kruskal_with_dsu.html) | :heavy_check_mark: |
 | Prüfer Code | [ru](http://e-maxx.ru/algo/prufer_code_cayley_formula) [en](https://e-maxx-eng.appspot.com/graph/pruefer_code.html) | :heavy_check_mark: |
-| Finding Eulerian path or Eulerian cycle is O (M)| [ru](http://e-maxx.ru/algo/euler_path) | :heavy_multiplication_x: |
+| Eulerian path | [ru](http://e-maxx.ru/algo/euler_path) [en](https://cp-algorithms.com/graph/euler_path.html) | :heavy_check_mark: |
 | Strongly Connected Components and Condensation Graph | [ru](http://e-maxx.ru/algo/strong_connected_components) [en](http://e-maxx-eng.appspot.com/graph/strongly-connected-components.html) | :heavy_check_mark: |
 | Maximum Flow - Ford-Fulkerson and Edmonds-Karp | [ru](http://e-maxx.ru/algo/edmonds_karp) [en](https://e-maxx-eng.appspot.com/graph/edmonds_karp.html) | :heavy_check_mark: |
 | Maximum Flow - Push-relabel method | [ru](http://e-maxx.ru/algo/preflow_push) [en](https://e-maxx-eng.appspot.com/graph/push-relabel.html) | :heavy_check_mark: |
@@ -145,6 +146,7 @@
 | Finding the minimum cut algorithm Curtains-Wagner-O(N^3) | [ru](http://e-maxx.ru/algo/stoer_wagner_mincut) | :heavy_multiplication_x: |
 | The flow of minimum cost, minimum cost circulation. The algorithm for removing cycles of negative weight | [ru](http://e-maxx.ru/algo/min_cost_flow_negative_cycles) | :heavy_multiplication_x: |
 | Maximum flow - Dinic's algorithm | [ru](http://e-maxx.ru/algo/dinic) [en](https://cp-algorithms.com/graph/dinic.html) | :heavy_check_mark: |
+| Maximum flow - MPM algorithm | [en](https://cp-algorithms.com/graph/mpm.html) | :new: |
 | The Kuhn algorithm of finding a maximum matching in O (N M) | [ru](http://e-maxx.ru/algo/kuhn_matching) | :heavy_multiplication_x: |
 | Finding the highest weight vertex-weighted matching in O (N^3)| [ru](http://e-maxx.ru/algo/vertex_weighted_matching) | :heavy_multiplication_x: |
 | Edmonds algorithm finds the maximum matching in arbitrary graphs in O (N^3) | [ru](http://e-maxx.ru/algo/matching_edmonds) | :heavy_multiplication_x: |
@@ -155,7 +157,7 @@
 | Construction of graph with given edge connectivity, vertex connectivity, and minimum degree | [ru](http://e-maxx.ru/algo/connectivity_back_problem) [en](https://e-maxx-eng.appspot.com/graph/edge_vertex_connectivity.html) | :heavy_check_mark: |
 | The inverse problem SSSP (inverse-SSSP - inverse shortest paths from one vertex) in O (M)| [ru](http://e-maxx.ru/algo/inverse_sssp) | :heavy_multiplication_x: |
 | Inverse MST (inverse-MST - inverse of the minimum core) in O (N M^2)| [ru](http://e-maxx.ru/algo/inverse_mst) | :heavy_multiplication_x: |
-| Paint the edges of the tree (data structure) in O (log N)| [ru](http://e-maxx.ru/algo/tree_painting) | :heavy_multiplication_x: |
+| Tree painting | [ru](http://e-maxx.ru/algo/tree_painting) [en](https://cp-algorithms.com/graph/tree_painting.html) | :heavy_check_mark: |
 | 2-SAT | [ru](http://e-maxx.ru/algo/2_sat) [en](http://e-maxx-eng.appspot.com/graph/2SAT.html) | :heavy_check_mark: |
 | Heavy-light decomposition | [ru](http://e-maxx.ru/algo/heavy_light) [en](https://cp-algorithms.com/graph/hld.html) | :heavy_check_mark: |
 | **Sequences** | | 3/3 |
