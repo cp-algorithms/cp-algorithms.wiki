@@ -79,12 +79,12 @@
 | Binary Search |  | :heavy_multiplication_x: |
 | Ternary Search | [ru](http://e-maxx.ru/algo/ternary_search) [en](http://e-maxx-eng.appspot.com/num_methods/ternary_search.html) | :heavy_check_mark: |
 | Newton's method for finding roots | [ru](http://e-maxx.ru/algo/roots_newton) [en](http://e-maxx-eng.appspot.com/num_methods/roots_newton.html) | :heavy_check_mark: |
-| **Geometry** | | 14/23 + 4 |
+| **Geometry** | | 15/23 + 4 |
 | Basic Geometry | [en](https://e-maxx-eng.appspot.com/geometry/basic-geometry.html) | :new: |
 | Length of the union of intervals on a line in O(N log N) | [ru](http://e-maxx.ru/algo/length_of_segments_union) [en](http://e-maxx-eng.appspot.com/geometry/length-of-segments-union.html) | :heavy_check_mark: |
 | Oriented area of a triangle and predicate "clockwise" | [ru](http://e-maxx.ru/algo/oriented_area) [en](http://e-maxx-eng.appspot.com/geometry/oriented-triangle-area.html) | :heavy_check_mark: |
 | Check if two segments intersect  | [ru](http://e-maxx.ru/algo/segments_intersection_checking) [en](https://cp-algorithms.com/geometry/check-segments-intersection.html) | :heavy_check_mark: |
-| Finding the equation of the straight line to cut  | [ru](http://e-maxx.ru/algo/segment_to_line) | :heavy_multiplication_x: |
+| Finding the equation of the straight line to cut  | [ru](http://e-maxx.ru/algo/segment_to_line) [en](https://cp-algorithms.com/geometry/segment-to-line.html) | :heavy_check_mark: |
 | Intersection Point of Lines | [ru](http://e-maxx.ru/algo/lines_intersection) [en](http://e-maxx-eng.appspot.com/geometry/lines-intersection.html) | :heavy_check_mark: |
 | Finding Intersection point of Two Segments  | [ru](http://e-maxx.ru/algo/segments_intersection) [en](https://cp-algorithms.com/geometry/segments-intersection.html) | :heavy_check_mark: |
 | Circle-Line Intersection | [ru](http://e-maxx.ru/algo/circle_line_intersection) [en](http://e-maxx-eng.appspot.com/geometry/circle-line-intersection.html) | :heavy_check_mark: |
