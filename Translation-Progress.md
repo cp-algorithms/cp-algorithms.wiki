@@ -1,4 +1,4 @@
-# Translation Progress (121.5 / 145 + 12)
+# Translation Progress (123.5 / 145 + 12)
 
 | Article | Links ru/en | Progress |
 | :------ | :---------: | :------: |
@@ -168,8 +168,8 @@
 | Scheduling jobs on one machine | [ru](http://e-maxx.ru/algo/johnson_problem_1) [en](http://e-maxx-eng.appspot.com/schedules/schedule_one_machine.html) | :heavy_check_mark: |
 | Scheduling jobs on two machines | [ru](http://e-maxx.ru/algo/johnson_problem_2) [en](http://e-maxx-eng.appspot.com/schedules/schedule_two_machines.html) | :heavy_check_mark: |
 | The Optimal Schedule Of Jobs Given Their Deadlines And Durations | [ru](http://e-maxx.ru/algo/schedule_with_completion_duration) [en](http://e-maxx-eng.appspot.com/schedules/schedule-with-completion-duration.html) | :heavy_check_mark: |
-| **Miscellaneous** | | 3/4 |
+| **Miscellaneous** | | 4/4 |
 | Joseph's Problem  | [ru](http://e-maxx.ru/algo/joseph_problem) [en](https://cp-algorithms.com/others/josephus_problem.html) | :heavy_check_mark: |
 | 15 Puzzle Game: Existence Of The Solution | [ru](http://e-maxx.ru/algo/15_puzzle) [en](http://e-maxx-eng.appspot.com/others/15-puzzle.html) | :heavy_check_mark: |
-| The Tree Stern-Brocot. A Number Farea  | [ru](http://e-maxx.ru/algo/stern_brocot_farey) | :heavy_multiplication_x: |
+| The Stern-Brocot tree and Farey sequences | [ru](http://e-maxx.ru/algo/stern_brocot_farey) [en](https://cp-algorithms.com/others/stern_brocot_tree_farey_sequences.html) | :heavy_check_mark: |
 | Search the subsegment with the maximum/minimum sum  | [ru](http://e-maxx.ru/algo/maximum_average_segment) [en](https://cp-algorithms.com/others/maximum_average_segment.html) | :heavy_check_mark: |
