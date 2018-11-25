@@ -103,7 +103,7 @@
 | Finding all faces, the outer face of a planar graph in O (N log N)  | [ru](http://e-maxx.ru/algo/facets) | :heavy_multiplication_x: |
 | Finding the nearest pair of points  | [ru](http://e-maxx.ru/algo/nearest_points) [en](https://cp-algorithms.com/geometry/nearest_points.html) | :heavy_check_mark: |
 | Transforming the geometry of inversion  | [ru](http://e-maxx.ru/algo/geometric_inversion) | :heavy_multiplication_x: |
-| Finding common tangents to two circles  | [ru](http://e-maxx.ru/algo/circle_tangents) | :heavy_multiplication_x: |
+| Finding common tangents to two circles  | [ru](http://e-maxx.ru/algo/circle_tangents) [en](https://cp-algorithms.com/geometry/tangents-to-two-circles.html) | :heavy_check_mark: |
 | Search for a pair of intersecting segments  | [ru](http://e-maxx.ru/algo/intersecting_segments) [en](https://cp-algorithms.com/geometry/intersecting_segments.html) | :heavy_check_mark: |
 | Convex hull trick and Li Chao tree | [en](http://e-maxx-eng.appspot.com/geometry/convex_hull_trick.html) | :new: |
 | Point location in O(log n) | [en](https://cp-algorithms.com/geometry/point-location.html) | :new: |
