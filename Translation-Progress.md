@@ -71,9 +71,9 @@
 | Generating all K-combinations | [ru](http://e-maxx.ru/algo/generating_combinations) [en](https://e-maxx-eng.appspot.com/combinatorics/generating_combinations.html) | :heavy_check_mark: |
 | Burnside's lemma / Pólya enumeration theorem | [ru](http://e-maxx.ru/algo/burnside_polya) [en](https://e-maxx-eng.appspot.com/combinatorics/burnside.html) | :heavy_check_mark: |
 | Stars and bars theorem | [en](https://e-maxx-eng.appspot.com/combinatorics/stars_and_bars.html) | :new: |
-| **Game Theory** | | 1/2 |
+| **Game Theory** | | 1.5/2 |
 | Games on arbitrary graphs | [ru](http://e-maxx.ru/algo/games_on_graphs) [en](https://e-maxx-eng.appspot.com/game_theory/games_on_graphs.html) | :heavy_check_mark: |
-| Theory Spraga Grande. Nim  | [ru](http://e-maxx.ru/algo/sprague_grundy) | :heavy_multiplication_x: |
+| Sprague-Grandy's Theorem. Nim  | [ru](http://e-maxx.ru/algo/sprague_grundy) [en](https://cp-algorithms.com/game_theory/sprague-grundy-nim.html) | :wavy_dash: |
 | **Numerical Methods** | | 3/3 |
 | Integration by Simpson's formula  | [ru](http://e-maxx.ru/algo/simpson_integrating) [en](https://cp-algorithms.com/num_methods/simpson-integration.html) | :heavy_check_mark: |
 | Binary Search |  | :heavy_multiplication_x: |
