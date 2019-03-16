@@ -110,7 +110,7 @@
 | Search for a pair of intersecting segments  | [ru](http://e-maxx.ru/algo/intersecting_segments) [ru_src](http://e-maxx.ru/algo/src_intersecting_segments) [en](https://cp-algorithms.com/geometry/intersecting_segments.html) | :heavy_check_mark: |
 | Convex hull trick and Li Chao tree | [en](http://e-maxx-eng.appspot.com/geometry/convex_hull_trick.html) | :new: |
 | Point location in O(log n) | [en](https://cp-algorithms.com/geometry/point-location.html) | :new: |
-| **Graphs** | | 41/51 + 1 |
+| **Graphs** | | 41/51 + 2 |
 | Breadth First Search | [ru](http://e-maxx.ru/algo/bfs) [ru_src](http://e-maxx.ru/algo/src_bfs) [en](http://e-maxx-eng.appspot.com/graph/breadth-first-search.html) | :heavy_check_mark: |
 | Depth First Search | [ru](http://e-maxx.ru/algo/dfs) [ru_src](http://e-maxx.ru/algo/src_dfs) [en](http://e-maxx-eng.appspot.com/graph/depth-first-search.html) | :heavy_check_mark: |
 | Bipartite Graph Check | [ru](http://e-maxx.ru/algo/bipartite_checking) [ru_src](http://e-maxx.ru/algo/src_bipartite_checking) [en](http://e-maxx-eng.appspot.com/graph/bipartite-check.html) | :heavy_check_mark: |
@@ -136,6 +136,7 @@
 | Minimum Spanning Tree - Prim's algorithm | [ru](http://e-maxx.ru/algo/mst_prim) [ru_src](http://e-maxx.ru/algo/src_mst_prim) [en](https://e-maxx-eng.appspot.com/graph/mst_prim.html) | :heavy_check_mark: |
 | Minimum Spanning Tree - Kruskal | [ru](http://e-maxx.ru/algo/mst_kruskal) [ru_src](http://e-maxx.ru/algo/src_mst_kruskal) [en](http://e-maxx-eng.appspot.com/graph/mst_kruskal.html) | :heavy_check_mark: |
 | Minimum Spanning Tree - Kruskal with Disjoint Set Union | [ru](http://e-maxx.ru/algo/mst_kruskal_with_dsu) [ru_src](http://e-maxx.ru/algo/src_mst_kruskal_with_dsu) [en](http://e-maxx-eng.appspot.com/graph/mst_kruskal_with_dsu.html) | :heavy_check_mark: |
+| Second best MST | [en](https://cp-algorithms.com/graph/second_best_mst.html) | :new: |
 | Prüfer Code | [ru](http://e-maxx.ru/algo/prufer_code_cayley_formula) [ru_src](http://e-maxx.ru/algo/src_prufer_code_cayley_formula) [en](https://e-maxx-eng.appspot.com/graph/pruefer_code.html) | :heavy_check_mark: |
 | Eulerian path | [ru](http://e-maxx.ru/algo/euler_path) [ru_src](http://e-maxx.ru/algo/src_euler_path) [en](https://cp-algorithms.com/graph/euler_path.html) | :heavy_check_mark: |
 | Strongly Connected Components and Condensation Graph | [ru](http://e-maxx.ru/algo/strong_connected_components) [ru_src](http://e-maxx.ru/algo/src_strong_connected_components) [en](http://e-maxx-eng.appspot.com/graph/strongly-connected-components.html) | :heavy_check_mark: |
