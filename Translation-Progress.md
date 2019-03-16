@@ -2,7 +2,7 @@
 
 | Article | Links ru/en | Progress |
 | :------ | :---------: | :------: |
-| **Algebra** | | 21/23 + 1 |
+| **Algebra** | | 22/23 + 3 |
 | Euler's Totient Function | [ru](http://e-maxx.ru/algo/euler_function) [ru_src](http://e-maxx.ru/algo/src_euler_function) [en](http://e-maxx-eng.appspot.com/algebra/phi-function.html) | :heavy_check_mark: |
 | Number of divisors / sum of divisors | [en](https://e-maxx-eng.appspot.com/algebra/divisors.html) | :new: |
 | Euclidean algorithm for finding the GCD (greatest common divisor) | [ru](http://e-maxx.ru/algo/euclid_algorithm) [ru_src](http://e-maxx.ru/algo/src_euclid_algorithm) [en](http://e-maxx-eng.appspot.com/algebra/euclid-algorithm.html) | :heavy_check_mark: |
@@ -24,8 +24,10 @@
 | Fibonacci Numbers | [ru](http://e-maxx.ru/algo/fibonacci_numbers) [ru_src](http://e-maxx.ru/algo/src_fibonacci_numbers) [en](http://e-maxx-eng.appspot.com/algebra/fibonacci-numbers.html) | :heavy_check_mark: |
 | Finding Power of Factorial Divisor | [ru](http://e-maxx.ru/algo/factorial_divisors) [ru_src](http://e-maxx.ru/algo/src_factorial_divisors) [en](http://e-maxx-eng.appspot.com/algebra/factorial-divisors.html) | :heavy_check_mark: |
 | The factorial N! modulo P in O (P log N) | [ru](http://e-maxx.ru/algo/modular_factorial) [ru_src](http://e-maxx.ru/algo/src_modular_factorial) [en](https://cp-algorithms.com/algebra/factorial-modulo.html) | :heavy_check_mark: |
+| Primality tests | [en](https://cp-algorithms.com/algebra/primality_tests.html) | :new: |
 | BPSW test on the simplicity of numbers in O (log N)| [ru](http://e-maxx.ru/algo/bpsw) [ru_src](http://e-maxx.ru/algo/src_bpsw) | :heavy_multiplication_x: |
-| Efficient algorithms for factorization: Pollard p-1 Pollard p, bent, Pollard Monte Carlo, Farm| [ru](http://e-maxx.ru/algo/factorization) [ru_src](http://e-maxx.ru/algo/src_factorization) | :heavy_multiplication_x: |
+| Factorization algorithms | [ru](http://e-maxx.ru/algo/factorization) [ru_src](http://e-maxx.ru/algo/src_factorization) [en](https://cp-algorithms.com/algebra/factorization.html) | :heavy_check_mark: |
+| Montgomery Multiplication | [en](https://cp-algorithms.com/algebra/montgomery_multiplication.html) | :new: |
 | Fast Fourier transform | [ru](http://e-maxx.ru/algo/fft_multiply) [ru_src](http://e-maxx.ru/algo/src_fft_multiply) [en](https://e-maxx-eng.appspot.com/algebra/fft.html) | :heavy_check_mark: |
 | **Data Structures** | | 7/7 + 3 |
 | Disjoint Set Union | [ru](http://e-maxx.ru/algo/dsu) [ru_src](http://e-maxx.ru/algo/src_dsu) [en](http://e-maxx-eng.appspot.com/data_structures/disjoint_set_union.html) | :heavy_check_mark: |
