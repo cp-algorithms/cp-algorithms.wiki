@@ -110,10 +110,11 @@
 | Search for a pair of intersecting segments  | [ru](http://e-maxx.ru/algo/intersecting_segments) [ru_src](http://e-maxx.ru/algo/src_intersecting_segments) [en](https://cp-algorithms.com/geometry/intersecting_segments.html) | :heavy_check_mark: |
 | Convex hull trick and Li Chao tree | [en](http://e-maxx-eng.appspot.com/geometry/convex_hull_trick.html) | :new: |
 | Point location in O(log n) | [en](https://cp-algorithms.com/geometry/point-location.html) | :new: |
-| **Graphs** | | 41/51 + 2 |
+| **Graphs** | | 41/51 + 3 |
 | Breadth First Search | [ru](http://e-maxx.ru/algo/bfs) [ru_src](http://e-maxx.ru/algo/src_bfs) [en](http://e-maxx-eng.appspot.com/graph/breadth-first-search.html) | :heavy_check_mark: |
 | Depth First Search | [ru](http://e-maxx.ru/algo/dfs) [ru_src](http://e-maxx.ru/algo/src_dfs) [en](http://e-maxx-eng.appspot.com/graph/depth-first-search.html) | :heavy_check_mark: |
 | Bipartite Graph Check | [ru](http://e-maxx.ru/algo/bipartite_checking) [ru_src](http://e-maxx.ru/algo/src_bipartite_checking) [en](http://e-maxx-eng.appspot.com/graph/bipartite-check.html) | :heavy_check_mark: |
+| 0-1 BFS | [en](https://cp-algorithms.com/graph/01_bfs.html) | :new: |
 | Kirchhoff Theorem | [ru](http://e-maxx.ru/algo/kirchhoff_theorem) [ru_src](http://e-maxx.ru/algo/src_kirchhoff_theorem) [en](http://e-maxx-eng.appspot.com/graph/kirchhoff-theorem.html) | :heavy_check_mark: |
 | Topological Sorting | [ru](http://e-maxx.ru/algo/topological_sort) [ru_src](http://e-maxx.ru/algo/src_topological_sort) [en](http://e-maxx-eng.appspot.com/graph/topological-sort.html) | :heavy_check_mark: |
 | Finding Bridges in O(N+M) | [ru](http://e-maxx.ru/algo/bridge_searching) [ru_src](http://e-maxx.ru/algo/src_bridge_searching) [en](http://e-maxx-eng.appspot.com/graph/bridge-searching.html) | :heavy_check_mark: |
