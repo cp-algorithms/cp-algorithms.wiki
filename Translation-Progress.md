@@ -2,7 +2,7 @@
 
 | Article | Links ru/en | Progress |
 | :------ | :---------: | :------: |
-| **Algebra** | | 22/23 + 3 |
+| **Algebra** | | 22/23 + 4 |
 | Euler's Totient Function | [ru](http://e-maxx.ru/algo/euler_function) [ru_src](http://e-maxx.ru/algo/src_euler_function) [en](http://e-maxx-eng.appspot.com/algebra/phi-function.html) | :heavy_check_mark: |
 | Number of divisors / sum of divisors | [en](https://e-maxx-eng.appspot.com/algebra/divisors.html) | :new: |
 | Euclidean algorithm for finding the GCD (greatest common divisor) | [ru](http://e-maxx.ru/algo/euclid_algorithm) [ru_src](http://e-maxx.ru/algo/src_euclid_algorithm) [en](http://e-maxx-eng.appspot.com/algebra/euclid-algorithm.html) | :heavy_check_mark: |
@@ -29,6 +29,7 @@
 | Factorization algorithms | [ru](http://e-maxx.ru/algo/factorization) [ru_src](http://e-maxx.ru/algo/src_factorization) [en](https://cp-algorithms.com/algebra/factorization.html) | :heavy_check_mark: |
 | Montgomery Multiplication | [en](https://cp-algorithms.com/algebra/montgomery_multiplication.html) | :new: |
 | Fast Fourier transform | [ru](http://e-maxx.ru/algo/fft_multiply) [ru_src](http://e-maxx.ru/algo/src_fft_multiply) [en](https://e-maxx-eng.appspot.com/algebra/fft.html) | :heavy_check_mark: |
+| Operations on polynomials and series | [en](https://cp-algorithms.com/algebra/polynomial.html) | :new: |
 | **Data Structures** | | 7/7 + 3 |
 | Disjoint Set Union | [ru](http://e-maxx.ru/algo/dsu) [ru_src](http://e-maxx.ru/algo/src_dsu) [en](http://e-maxx-eng.appspot.com/data_structures/disjoint_set_union.html) | :heavy_check_mark: |
 | Fenwick Tree | [ru](http://e-maxx.ru/algo/fenwick_tree) [ru_src](http://e-maxx.ru/algo/src_fenwick_tree) [en](http://e-maxx-eng.appspot.com/data_structures/fenwick.html) | :heavy_check_mark: |
