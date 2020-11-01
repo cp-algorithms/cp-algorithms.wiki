@@ -1,4 +1,4 @@
-# Translation Progress (126 / 145 + 18)
+# Translation Progress (127 / 145 + 18)
 
 | Article | Links ru/en | Progress |
 | :------ | :---------: | :------: |
@@ -82,7 +82,7 @@
 | Binary Search |  | :heavy_multiplication_x: |
 | Ternary Search | [ru](http://e-maxx.ru/algo/ternary_search) [src](http://e-maxx.ru/algo/src_ternary_search) [en](http://e-maxx-eng.appspot.com/num_methods/ternary_search.html) | :heavy_check_mark: |
 | Newton's method for finding roots | [ru](http://e-maxx.ru/algo/roots_newton) [src](http://e-maxx.ru/algo/src_roots_newton) [en](http://e-maxx-eng.appspot.com/num_methods/roots_newton.html) | :heavy_check_mark: |
-| **Geometry** | | 16/23 + 5 |
+| **Geometry** | | 17/23 + 5 |
 | Basic Geometry | [en](https://e-maxx-eng.appspot.com/geometry/basic-geometry.html) | :new: |
 | Length of the union of intervals on a line in O(N log N) | [ru](http://e-maxx.ru/algo/length_of_segments_union) [src](http://e-maxx.ru/algo/src_length_of_segments_union) [en](http://e-maxx-eng.appspot.com/geometry/length-of-segments-union.html) | :heavy_check_mark: |
 | Oriented area of a triangle and predicate "clockwise" | [ru](http://e-maxx.ru/algo/oriented_area) [src](http://e-maxx.ru/algo/src_oriented_area) [en](http://e-maxx-eng.appspot.com/geometry/oriented-triangle-area.html) | :heavy_check_mark: |
@@ -98,7 +98,7 @@
 | The task of covering segments by points| [ru](http://e-maxx.ru/algo/covering_segments) [src](http://e-maxx.ru/algo/src_covering_segments) | :heavy_multiplication_x: |
 | The centers of gravity of polygons and polyhedra  | [ru](http://e-maxx.ru/algo/gravity_center) [src](http://e-maxx.ru/algo/src_gravity_center) | :heavy_multiplication_x: |
 | Convex Hull construction using Graham's Scan | [ru](http://e-maxx.ru/algo/convex_hull_graham) [src](http://e-maxx.ru/algo/src_convex_hull_graham) [en](https://e-maxx-eng.appspot.com/geometry/grahams-scan-convex-hull.html) | :heavy_check_mark: |
-| Finding the area of the Union of triangles. The method of vertical decomposition| [ru](http://e-maxx.ru/algo/triangles_union) [src](http://e-maxx.ru/algo/src_triangles_union) | :heavy_multiplication_x: |
+| Vertical decomposition | [ru](http://e-maxx.ru/algo/triangles_union) [src](http://e-maxx.ru/algo/src_triangles_union) [en](https://cp-algorithms.com/geometry/vertical_decomposition.html) | :heavy_check_mark:  |
 | Minkowski sum of convex polygons | [en](https://cp-algorithms.com/geometry/minkowski.html) | :new: |
 | Check points belong to the convex polygon in O (log N)| [ru](http://e-maxx.ru/algo/pt_in_polygon) [src](http://e-maxx.ru/algo/src_pt_in_polygon) [en](https://cp-algorithms.com/geometry/point-in-convex-polygon.html) | :heavy_check_mark: |
 | Finding the inscribed circle in the convex polygon using ternary search in O (N logTwo C)| [ru](http://e-maxx.ru/algo/inscribed_circle_ternary) [src](http://e-maxx.ru/algo/src_inscribed_circle_ternary) | :heavy_multiplication_x: |
