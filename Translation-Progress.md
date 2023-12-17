@@ -1,4 +1,4 @@
-# Translation Progress (127 / 145 + 18)
+# Translation Progress (129 / 145 + 18)
 
 | Article | Links ru/en | Progress |
 | :------ | :---------: | :------: |
@@ -111,7 +111,7 @@
 | Search for a pair of intersecting segments  | [ru](http://e-maxx.ru/algo/intersecting_segments) [src](http://e-maxx.ru/algo/src_intersecting_segments) [en](https://cp-algorithms.com/geometry/intersecting_segments.html) | :heavy_check_mark: |
 | Convex hull trick and Li Chao tree | [en](http://e-maxx-eng.appspot.com/geometry/convex_hull_trick.html) | :new: |
 | Point location in O(log n) | [en](https://cp-algorithms.com/geometry/point-location.html) | :new: |
-| **Graphs** | | 41/51 + 3 |
+| **Graphs** | | 43/51 + 3 |
 | Breadth First Search | [ru](http://e-maxx.ru/algo/bfs) [src](http://e-maxx.ru/algo/src_bfs) [en](http://e-maxx-eng.appspot.com/graph/breadth-first-search.html) | :heavy_check_mark: |
 | Depth First Search | [ru](http://e-maxx.ru/algo/dfs) [src](http://e-maxx.ru/algo/src_dfs) [en](http://e-maxx-eng.appspot.com/graph/depth-first-search.html) | :heavy_check_mark: |
 | Bipartite Graph Check | [ru](http://e-maxx.ru/algo/bipartite_checking) [src](http://e-maxx.ru/algo/src_bipartite_checking) [en](http://e-maxx-eng.appspot.com/graph/bipartite-check.html) | :heavy_check_mark: |
@@ -148,12 +148,12 @@
 | Flows with demands | [ru](http://e-maxx.ru/algo/flow_with_limits) [src](http://e-maxx.ru/algo/src_flow_with_limits) [en](https://e-maxx-eng.appspot.com/graph/flow_with_demands.html) | :heavy_check_mark: |
 | Minimum-cost flow | [ru](http://e-maxx.ru/algo/min_cost_flow) [src](http://e-maxx.ru/algo/src_min_cost_flow) [en](https://e-maxx-eng.appspot.com/graph/min_cost_flow.html) | :heavy_check_mark: |
 | Assignment problem. Solution using min-cost-flow in O (N^5)| [ru](http://e-maxx.ru/algo/assignment_mincostflow) [src](http://e-maxx.ru/algo/src_assignment_mincostflow) [en](https://cp-algorithms.com/graph/Assignment-problem-min-flow.html) | :heavy_check_mark: |
-| Assignment problem. Hungarian algorithm (Kuhn algorithm) in O (N^3) | [ru](http://e-maxx.ru/algo/assignment_hungary) [src](http://e-maxx.ru/algo/src_assignment_hungary) | :heavy_multiplication_x: |
+| Assignment problem. Hungarian algorithm (Kuhn algorithm) in O (N^3) | [ru](http://e-maxx.ru/algo/assignment_hungary) [src](http://e-maxx.ru/algo/src_assignment_hungary) [en](https://cp-algorithms.com/graph/hungarian-algorithm.html) | :heavy_check_mark: |
 | Finding the minimum cut algorithm Curtains-Wagner-O(N^3) | [ru](http://e-maxx.ru/algo/stoer_wagner_mincut) [src](http://e-maxx.ru/algo/src_stoer_wagner_mincut) | :heavy_multiplication_x: |
 | The flow of minimum cost, minimum cost circulation. The algorithm for removing cycles of negative weight | [ru](http://e-maxx.ru/algo/min_cost_flow_negative_cycles) [src](http://e-maxx.ru/algo/src_min_cost_flow_negative_cycles) | :heavy_multiplication_x: |
 | Maximum flow - Dinic's algorithm | [ru](http://e-maxx.ru/algo/dinic) [src](http://e-maxx.ru/algo/src_dinic) [en](https://cp-algorithms.com/graph/dinic.html) | :heavy_check_mark: |
 | Maximum flow - MPM algorithm | [en](https://cp-algorithms.com/graph/mpm.html) | :new: |
-| The Kuhn algorithm of finding a maximum matching in O (N M) | [ru](http://e-maxx.ru/algo/kuhn_matching) [src](http://e-maxx.ru/algo/src_kuhn_matching) | :heavy_multiplication_x: |
+| The Kuhn algorithm of finding a maximum matching in O (N M) | [ru](http://e-maxx.ru/algo/kuhn_matching) [src](http://e-maxx.ru/algo/src_kuhn_matching) [en](https://cp-algorithms.com/graph/kuhn_maximum_bipartite_matching.html) |:heavy_check_mark: |
 | Finding the highest weight vertex-weighted matching in O (N^3)| [ru](http://e-maxx.ru/algo/vertex_weighted_matching) [src](http://e-maxx.ru/algo/src_vertex_weighted_matching) | :heavy_multiplication_x: |
 | Edmonds algorithm finds the maximum matching in arbitrary graphs in O (N^3) | [ru](http://e-maxx.ru/algo/matching_edmonds) [src](http://e-maxx.ru/algo/src_matching_edmonds) | :heavy_multiplication_x: |
 | Coating of oriented paths in the acyclic graph | [ru](http://e-maxx.ru/algo/path_cover) [src](http://e-maxx.ru/algo/src_path_cover) | :heavy_multiplication_x: |
