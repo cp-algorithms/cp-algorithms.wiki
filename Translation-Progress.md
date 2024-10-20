@@ -1,4 +1,4 @@
-# Translation Progress (129 / 145 + 19)
+# Translation Progress (129 / 145 + 20)
 
 | Article | Links ru/en | Progress |
 | :------ | :---------: | :------: |
@@ -41,8 +41,9 @@
 | Modification of stack / queue for finding the minimum in O(1) | [ru](http://e-maxx.ru/algo/stacks_for_minima) [src](http://e-maxx.ru/algo/src_stacks_for_minima) [en](http://e-maxx-eng.appspot.com/data_structures/stack_queue_modification.html) | :heavy_check_mark: |
 | Randomized heap | [ru](http://e-maxx.ru/algo/randomized_heap) [src](http://e-maxx.ru/algo/src_randomized_heap) [en](https://e-maxx-eng.appspot.com/data_structures/randomized_heap.html) | :heavy_check_mark: |
 | Delete from data structure | [en](https://cp-algorithms.com/data_structures/deleting_in_log_n.html) | :new: |
-| **Dynamic Programming** | | 2/2 + 2|
+| **Dynamic Programming** | | 2/2 + 3|
 Introduction to Dynamic Programming| [en](https://cp-algorithms.com/dynamic_programming/intro_to_dp.html)|:new:|
+| Knapsack Problem| [en](https://cp-algorithms.com/dynamic_programming/knapsack.html)| :new:|
 | Dynamic Programming on Broken Profile. Problem "Parquet" | [ru](http://e-maxx.ru/algo/profile_dynamics) [src](http://e-maxx.ru/algo/src_profile_dynamics) [en](http://e-maxx-eng.appspot.com/dynamic_programming/profile-dynamics.html) | :heavy_check_mark: |
 | Finding the largest zero submatrix | [ru](http://e-maxx.ru/algo/maximum_zero_submatrix) [src](http://e-maxx.ru/algo/src_maximum_zero_submatrix) [en](https://cp-algorithms.com/dynamic_programming/zero_matrix.html) | :heavy_check_mark: |
 | Divide and Conquer DP | [en](https://cp-algorithms.com/dynamic_programming/divide-and-conquer-dp.html) | :new: |
