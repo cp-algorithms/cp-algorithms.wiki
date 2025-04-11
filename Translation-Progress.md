@@ -52,7 +52,7 @@ Introduction to Dynamic Programming| [en](https://cp-algorithms.com/dynamic_prog
 | Rabin-Karp for String Matching | [ru](http://e-maxx.ru/algo/rabin_karp) [src](http://e-maxx.ru/algo/src_rabin_karp) [en](http://e-maxx-eng.appspot.com/string/rabin-karp.html) | :heavy_check_mark: |
 | Expression parsing | [ru](http://e-maxx.ru/algo/expressions_parsing) [src](http://e-maxx.ru/algo/src_expressions_parsing) [en](https://e-maxx-eng.appspot.com/string/expression_parsing.html) | :heavy_check_mark: |
 | Suffix Array | [ru](http://e-maxx.ru/algo/suffix_array) [src](http://e-maxx.ru/algo/src_suffix_array) [en](http://e-maxx-eng.appspot.com/string/suffix-array.html) | :heavy_check_mark: |
-| Suffix Automaton | [ru](http://e-maxx.ru/algo/suffix_automata) [src](http://e-maxx.ru/algo/src_suffix_automata) [en](https://cp-algorithms.com/string/suffix-automaton.html) | :wavy_dash: |
+| Suffix Automaton | [ru](http://e-maxx.ru/algo/suffix_automata) [src](http://e-maxx.ru/algo/src_suffix_automata) [en](https://cp-algorithms.com/string/suffix-automaton.html) |:heavy_check_mark: |
 | Suffix Tree | [ru](http://e-maxx.ru/algo/ukkonen) [src](http://e-maxx.ru/algo/src_ukkonen) [en](http://e-maxx-eng.appspot.com/string/suffix-tree-ukkonen.html) | :heavy_check_mark: |
 | Z-function | [ru](http://e-maxx.ru/algo/z_function) [src](http://e-maxx.ru/algo/src_z_function) [en](http://e-maxx-eng.appspot.com/string/z-function.html) | :heavy_check_mark: |
 | Prefix function | [ru](http://e-maxx.ru/algo/prefix_function) [src](http://e-maxx.ru/algo/src_prefix_function) [en](http://e-maxx-eng.appspot.com/string/prefix-function.html) |  :heavy_check_mark: |
