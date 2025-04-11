@@ -79,9 +79,9 @@ Introduction to Dynamic Programming| [en](https://cp-algorithms.com/dynamic_prog
 | **Game Theory** | | 1.5/2 |
 | Games on arbitrary graphs | [ru](http://e-maxx.ru/algo/games_on_graphs) [src](http://e-maxx.ru/algo/src_games_on_graphs) [en](https://e-maxx-eng.appspot.com/game_theory/games_on_graphs.html) | :heavy_check_mark: |
 | Sprague-Grandy's Theorem. Nim  | [ru](http://e-maxx.ru/algo/sprague_grundy) [src](http://e-maxx.ru/algo/src_sprague_grundy) [en](https://cp-algorithms.com/game_theory/sprague-grundy-nim.html) | :wavy_dash: |
-| **Numerical Methods** | | 3/3 |
+| **Numerical Methods** | | 3/3 + 1 |
 | Integration by Simpson's formula  | [ru](http://e-maxx.ru/algo/simpson_integrating) [src](http://e-maxx.ru/algo/src_simpson_integrating) [en](https://cp-algorithms.com/num_methods/simpson-integration.html) | :heavy_check_mark: |
-| Binary Search |  | :heavy_multiplication_x: |
+| Binary Search |  | :new: |
 | Ternary Search | [ru](http://e-maxx.ru/algo/ternary_search) [src](http://e-maxx.ru/algo/src_ternary_search) [en](http://e-maxx-eng.appspot.com/num_methods/ternary_search.html) | :heavy_check_mark: |
 | Newton's method for finding roots | [ru](http://e-maxx.ru/algo/roots_newton) [src](http://e-maxx.ru/algo/src_roots_newton) [en](http://e-maxx-eng.appspot.com/num_methods/roots_newton.html) | :heavy_check_mark: |
 | **Geometry** | | 17/23 + 5 |
