@@ -1,4 +1,4 @@
-# Translation Progress (129 / 145 + 20)
+# Translation Progress (129 / 145 + 21)
 
 | Article | Links ru/en | Progress |
 | :------ | :---------: | :------: |
