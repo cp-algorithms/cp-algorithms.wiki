@@ -47,7 +47,7 @@ Introduction to Dynamic Programming| [en](https://cp-algorithms.com/dynamic_prog
 | Dynamic Programming on Broken Profile. Problem "Parquet" | [ru](http://e-maxx.ru/algo/profile_dynamics) [src](http://e-maxx.ru/algo/src_profile_dynamics) [en](http://e-maxx-eng.appspot.com/dynamic_programming/profile-dynamics.html) | :heavy_check_mark: |
 | Finding the largest zero submatrix | [ru](http://e-maxx.ru/algo/maximum_zero_submatrix) [src](http://e-maxx.ru/algo/src_maximum_zero_submatrix) [en](https://cp-algorithms.com/dynamic_programming/zero_matrix.html) | :heavy_check_mark: |
 | Divide and Conquer DP | [en](https://cp-algorithms.com/dynamic_programming/divide-and-conquer-dp.html) | :new: |
-| **String Processing** | | 11.5/12 |
+| **String Processing** | | 12/12 |
 | String Hashing | [ru](http://e-maxx.ru/algo/string_hashes) [src](http://e-maxx.ru/algo/src_string_hashes) [en](http://e-maxx-eng.appspot.com/string/string-hashing.html) | :heavy_check_mark: |
 | Rabin-Karp for String Matching | [ru](http://e-maxx.ru/algo/rabin_karp) [src](http://e-maxx.ru/algo/src_rabin_karp) [en](http://e-maxx-eng.appspot.com/string/rabin-karp.html) | :heavy_check_mark: |
 | Expression parsing | [ru](http://e-maxx.ru/algo/expressions_parsing) [src](http://e-maxx.ru/algo/src_expressions_parsing) [en](https://e-maxx-eng.appspot.com/string/expression_parsing.html) | :heavy_check_mark: |
